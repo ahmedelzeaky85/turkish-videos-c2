@@ -1,0 +1,128 @@
+{
+ "level": "c2",
+ "day": 13,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "tr-c2-day13-s01",
+   "fr": "İnsan davranışları çoğu zaman bilinçdışı süreçlerle şekillenir.",
+   "ar": "سلوك الإنسان كتير بيتشكل بعمليات لاواعية",
+   "bytes": 32448
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "tr-c2-day13-s02",
+   "fr": "Alışkanlık kazanmak yirmi bir gün sürer derler ama bilim farklı söylüyor.",
+   "ar": "بيقولوا العادة بتتكون في واحد وعشرين يوم بس العلم بيقول غير كده",
+   "bytes": 33984
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "tr-c2-day13-s03",
+   "fr": "Empati, öğrenilebilen bir beceridir.",
+   "ar": "التعاطف مهارة بتتعلم",
+   "bytes": 22464
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "tr-c2-day13-s04",
+   "fr": "Çocukluk deneyimleri yetişkin kişiliğinde iz bırakır.",
+   "ar": "تجارب الطفولة بتسيب أثر في شخصية الكبير",
+   "bytes": 28992
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "tr-c2-day13-s05",
+   "fr": "Olumlu pekiştirme cezadan daha etkilidir.",
+   "ar": "التعزيز الإيجابي أكتر فعالية من العقاب",
+   "bytes": 22848
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "tr-c2-day13-s06",
+   "fr": "Öz farkındalık, kişisel gelişimin ilk basamağıdır.",
+   "ar": "الوعي الذاتي أول درجة في التطور الشخصي",
+   "bytes": 28992
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "tr-c2-day13-s07",
+   "fr": "Kalabalık içinde yalnız hissetmek modern bir paradoks.",
+   "ar": "إنك تحس بالوحدة وسط الزحمة تناقض عصري",
+   "bytes": 32448
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "tr-c2-day13-s08",
+   "fr": "Duygusal zekâ, analitik zekâ kadar önemlidir.",
+   "ar": "الذكاء العاطفي مهم زي الذكاء التحليلي",
+   "bytes": 28608
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "tr-c2-day13-s09",
+   "fr": "Karar yorgunluğu gün sonunda hataları artırır.",
+   "ar": "إرهاق القرارات بيزود الأغلاط آخر اليوم",
+   "bytes": 25344
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "tr-c2-day13-s10",
+   "fr": "İçsel motivasyon dışsal ödülden kalıcıdır.",
+   "ar": "الحافز الداخلي أدوم من المكافأة الخارجية",
+   "bytes": 25152
+  },
+  {
+   "line": 11,
+   "file": "day13-line011.mp3",
+   "sentence_id": "tr-c2-day13-s11",
+   "fr": "Travma sonrası büyüme diye bir kavram var psikolojide.",
+   "ar": "في مفهوم في علم النفس اسمه النمو بعد الصدمة",
+   "bytes": 25728
+  },
+  {
+   "line": 12,
+   "file": "day13-line012.mp3",
+   "sentence_id": "tr-c2-day13-s12",
+   "fr": "Önyargılar, hızlı karar vermenin bedelidir.",
+   "ar": "الأحكام المسبقة ثمن اتخاذ القرار السريع",
+   "bytes": 25728
+  },
+  {
+   "line": 13,
+   "file": "day13-line013.mp3",
+   "sentence_id": "tr-c2-day13-s13",
+   "fr": "Kendine şefkat göstermek bencillik değildir.",
+   "ar": "إنك ترحم نفسك مش أنانية",
+   "bytes": 24384
+  },
+  {
+   "line": 14,
+   "file": "day13-line014.mp3",
+   "sentence_id": "tr-c2-day13-s14",
+   "fr": "Sosyal onay ihtiyacı davranışları yönlendirir.",
+   "ar": "الحاجة للقبول الاجتماعي بتوجه السلوك",
+   "bytes": 22848
+  },
+  {
+   "line": 15,
+   "file": "day13-line015.mp3",
+   "sentence_id": "tr-c2-day13-s15",
+   "fr": "Değişim, konfor alanının dışında başlar.",
+   "ar": "التغيير بيبدأ بره منطقة الراحة",
+   "bytes": 22848
+  }
+ ]
+}
