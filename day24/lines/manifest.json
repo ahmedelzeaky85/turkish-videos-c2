@@ -1,0 +1,104 @@
+{
+ "level": "c2",
+ "day": 24,
+ "count": 12,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day24-line001.mp3",
+   "sentence_id": "tr-c2-day24-s01",
+   "fr": "Affetmek gerçekten kendine yaptığın iyilik mi sence?",
+   "ar": "إنت شايف إن المسامحة فعلاً إحسان لنفسك؟",
+   "bytes": 27648
+  },
+  {
+   "line": 2,
+   "file": "day24-line002.mp3",
+   "sentence_id": "tr-c2-day24-s02",
+   "fr": "Kesinlikle. Kırılan güveni onarmak da zamana yayılıyor.",
+   "ar": "أكيد. وإصلاح الثقة المكسورة كمان محتاج وقت",
+   "bytes": 29952
+  },
+  {
+   "line": 3,
+   "file": "day24-line003.mp3",
+   "sentence_id": "tr-c2-day24-s03",
+   "fr": "Sınır koymak sevgisizlik değil saygıdır, bunu geç öğrendim.",
+   "ar": "وضع الحدود احترام مش قلة حب، ده اتعلمته متأخر",
+   "bytes": 33792
+  },
+  {
+   "line": 4,
+   "file": "day24-line004.mp3",
+   "sentence_id": "tr-c2-day24-s04",
+   "fr": "Her vedâ bir başlangıçtır aslında, unutma.",
+   "ar": "كل وداع في الحقيقة بداية، ما تنساش",
+   "bytes": 23808
+  },
+  {
+   "line": 5,
+   "file": "day24-line005.mp3",
+   "sentence_id": "tr-c2-day24-s05",
+   "fr": "Bu arada şehrin yeni projesini gördün mü? Tarihî doku korunacakmış.",
+   "ar": "بالمناسبة شفت مشروع المدينة الجديد؟ بيقولوا هيتم حماية النسيج التاريخي",
+   "bytes": 37248
+  },
+  {
+   "line": 6,
+   "file": "day24-line006.mp3",
+   "sentence_id": "tr-c2-day24-s06",
+   "fr": "Yeşil alan da artacakmış. Yaya dostu şehir, insan dostu şehirdir.",
+   "ar": "والمساحات الخضرا كمان هتزيد. المدينة الصديقة للمشاة صديقة للإنسان",
+   "bytes": 38784
+  },
+  {
+   "line": 7,
+   "file": "day24-line007.mp3",
+   "sentence_id": "tr-c2-day24-s07",
+   "fr": "Yatırım konusuna gelirsek: riski dağıtmak temel ilke.",
+   "ar": "لو جينا للاستثمار: توزيع المخاطر مبدأ أساسي",
+   "bytes": 29184
+  },
+  {
+   "line": 8,
+   "file": "day24-line008.mp3",
+   "sentence_id": "tr-c2-day24-s08",
+   "fr": "Kaybedemeyeceğin parayla asla risk alma, en önemlisi bu.",
+   "ar": "وما تخاطرش أبداً بفلوس مش قادر تخسرها، دي الأهم",
+   "bytes": 30912
+  },
+  {
+   "line": 9,
+   "file": "day24-line009.mp3",
+   "sentence_id": "tr-c2-day24-s09",
+   "fr": "Bayramda memlekete gidiyor musun?",
+   "ar": "رايح بلدك في العيد؟",
+   "bytes": 17472
+  },
+  {
+   "line": 10,
+   "file": "day24-line010.mp3",
+   "sentence_id": "tr-c2-day24-s10",
+   "fr": "Evet, kına gecesi var kuzenimin. Ağlamayla gülmenin buluştuğu yer.",
+   "ar": "أيوه، في ليلة حنة لابنة خالي. مكان بيتقابل فيه العياط بالضحك",
+   "bytes": 34944
+  },
+  {
+   "line": 11,
+   "file": "day24-line011.mp3",
+   "sentence_id": "tr-c2-day24-s11",
+   "fr": "Gelenekler nesilleri bağlayan düğümler gerçekten.",
+   "ar": "التقاليد فعلاً عقد بتربط الأجيال",
+   "bytes": 27072
+  },
+  {
+   "line": 12,
+   "file": "day24-line012.mp3",
+   "sentence_id": "tr-c2-day24-s12",
+   "fr": "İyi yolculuklar dilerim şimdiden.",
+   "ar": "أتمنالك رحلة سعيدة من دلوقتي",
+   "bytes": 16512
+  }
+ ]
+}
