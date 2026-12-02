@@ -1,0 +1,1656 @@
+{
+ "level": "c2",
+ "day": 30,
+ "count": 206,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day30-line001.mp3",
+   "sentence_id": "tr-c2-day30r-001",
+   "fr": "Seviyenin büyük tekrarına hoş geldiniz.",
+   "ar": "أهلاً بيك في المراجعة الكبيرة للمستوى",
+   "bytes": 21312
+  },
+  {
+   "line": 2,
+   "file": "day30-line002.mp3",
+   "sentence_id": "tr-c2-day30r-002",
+   "fr": "Her günün en önemli cümlelerini birlikte tekrar edeceğiz.",
+   "ar": "هنراجع مع بعض أهم جمل كل يوم",
+   "bytes": 27264
+  },
+  {
+   "line": 3,
+   "file": "day30-line003.mp3",
+   "sentence_id": "tr-c2-day30r-003",
+   "fr": "Hazırsan başlayalım.",
+   "ar": "لو مستعد، يلا نبدأ",
+   "bytes": 11328
+  },
+  {
+   "line": 4,
+   "file": "day30-line004.mp3",
+   "sentence_id": "tr-c2-day30r-004",
+   "fr": "Gün 1 : Üslup inceliği.",
+   "ar": "اليوم 1 : الدقة في الأسلوب",
+   "bytes": 20544
+  },
+  {
+   "line": 5,
+   "file": "day30-line005.mp3",
+   "sentence_id": "tr-c2-day30r-005",
+   "fr": "Cümle kısa ama etkisi büyüktü.",
+   "ar": "الجملة قصيرة بس تأثيرها كبير",
+   "bytes": 20352
+  },
+  {
+   "line": 6,
+   "file": "day30-line006.mp3",
+   "sentence_id": "tr-c2-day30r-006",
+   "fr": "Üslubundaki incelik herkesi etkiledi.",
+   "ar": "رقة أسلوبه أثرت في الكل",
+   "bytes": 23232
+  },
+  {
+   "line": 7,
+   "file": "day30-line007.mp3",
+   "sentence_id": "tr-c2-day30r-007",
+   "fr": "İroni, söylenenle kastedilenin zıtlığıdır.",
+   "ar": "التورية إن المقصود عكس المقول",
+   "bytes": 28032
+  },
+  {
+   "line": 8,
+   "file": "day30-line008.mp3",
+   "sentence_id": "tr-c2-day30r-008",
+   "fr": "Az söyleyip çok şey anlatmak bir sanattır.",
+   "ar": "إنك تقول قليل وتفهم كتير ده فن",
+   "bytes": 23424
+  },
+  {
+   "line": 9,
+   "file": "day30-line009.mp3",
+   "sentence_id": "tr-c2-day30r-009",
+   "fr": "Üslup, kişiliğin aynasıdır.",
+   "ar": "الأسلوب مراية الشخصية",
+   "bytes": 18048
+  },
+  {
+   "line": 10,
+   "file": "day30-line010.mp3",
+   "sentence_id": "tr-c2-day30r-010",
+   "fr": "Söz uçar, yazı kalır.",
+   "ar": "الكلام بيطير والكتابة بتفضل",
+   "bytes": 15168
+  },
+  {
+   "line": 11,
+   "file": "day30-line011.mp3",
+   "sentence_id": "tr-c2-day30r-011",
+   "fr": "Anlatımdaki sadelik, zekânın göstergesidir.",
+   "ar": "بساطة التعبير علامة الذكا",
+   "bytes": 26304
+  },
+  {
+   "line": 12,
+   "file": "day30-line012.mp3",
+   "sentence_id": "tr-c2-day30r-012",
+   "fr": "Gün 2 : İleri deyimler.",
+   "ar": "اليوم 2 : التعابير الاصطلاحية المتقدمة",
+   "bytes": 21312
+  },
+  {
+   "line": 13,
+   "file": "day30-line013.mp3",
+   "sentence_id": "tr-c2-day30r-013",
+   "fr": "Etekleri zil çalıyordu sevinçten.",
+   "ar": "كان بيطير من الفرحة",
+   "bytes": 19968
+  },
+  {
+   "line": 14,
+   "file": "day30-line014.mp3",
+   "sentence_id": "tr-c2-day30r-014",
+   "fr": "Bu meseleye kılı kırk yarıyor.",
+   "ar": "بيعمل حساب لكل تفصيلة في الموضوع ده",
+   "bytes": 17472
+  },
+  {
+   "line": 15,
+   "file": "day30-line015.mp3",
+   "sentence_id": "tr-c2-day30r-015",
+   "fr": "Kafasına koyduğunu yapar.",
+   "ar": "بيعمل اللي عازم عليه",
+   "bytes": 16512
+  },
+  {
+   "line": 16,
+   "file": "day30-line016.mp3",
+   "sentence_id": "tr-c2-day30r-016",
+   "fr": "Gönlü geniş bir insan, kimseyi kırmaz.",
+   "ar": "إنسان صدره واسع، مش بيكسر بخاطر حد",
+   "bytes": 21504
+  },
+  {
+   "line": 17,
+   "file": "day30-line017.mp3",
+   "sentence_id": "tr-c2-day30r-017",
+   "fr": "Bir eli yağda bir eli balda.",
+   "ar": "عايش في نعيم",
+   "bytes": 17088
+  },
+  {
+   "line": 18,
+   "file": "day30-line018.mp3",
+   "sentence_id": "tr-c2-day30r-018",
+   "fr": "Körün istediği bir göz, Allah verdi iki göz.",
+   "ar": "طلب حاجة صغيرة، ربنا اداه أكتر منها",
+   "bytes": 23424
+  },
+  {
+   "line": 19,
+   "file": "day30-line019.mp3",
+   "sentence_id": "tr-c2-day30r-019",
+   "fr": "Suya düşen hayalleri bir kenara bıraktı.",
+   "ar": "شال أحلامه اللي ضاعت على جنب",
+   "bytes": 20352
+  },
+  {
+   "line": 20,
+   "file": "day30-line020.mp3",
+   "sentence_id": "tr-c2-day30r-020",
+   "fr": "Gün 3 : Eleştirel çözümleme.",
+   "ar": "اليوم 3 : التحليل النقدي",
+   "bytes": 19008
+  },
+  {
+   "line": 21,
+   "file": "day30-line021.mp3",
+   "sentence_id": "tr-c2-day30r-021",
+   "fr": "Metni yüzeysel okumak yazarın niyetini kaçırtır.",
+   "ar": "القراية السطحية للنص بتخليك تفوت قصد الكاتب",
+   "bytes": 27648
+  },
+  {
+   "line": 22,
+   "file": "day30-line022.mp3",
+   "sentence_id": "tr-c2-day30r-022",
+   "fr": "Kaynağın güvenilirliği sorgulanmadan bilgi kabul edilmez.",
+   "ar": "مش ممكن نقبل المعلومة من غير ما نشكك في مصداقية المصدر",
+   "bytes": 30528
+  },
+  {
+   "line": 23,
+   "file": "day30-line023.mp3",
+   "sentence_id": "tr-c2-day30r-023",
+   "fr": "Kanıt yetersizliği iddiayı çürütür.",
+   "ar": "قلة الأدلة بتدحض الادعاء",
+   "bytes": 21888
+  },
+  {
+   "line": 24,
+   "file": "day30-line024.mp3",
+   "sentence_id": "tr-c2-day30r-024",
+   "fr": "Bağlamından koparılan cümle çarpıtılmaya açıktır.",
+   "ar": "الجملة اللي اتفصلت عن سياقها سهل تتفبرك",
+   "bytes": 25344
+  },
+  {
+   "line": 25,
+   "file": "day30-line025.mp3",
+   "sentence_id": "tr-c2-day30r-025",
+   "fr": "İstatistikler yalan söylemez ama çarpıtılabilir.",
+   "ar": "الإحصائيات مش بتكدب بس ممكن تتفبرك",
+   "bytes": 28032
+  },
+  {
+   "line": 26,
+   "file": "day30-line026.mp3",
+   "sentence_id": "tr-c2-day30r-026",
+   "fr": "Derinlemesine analiz yüzeysel yargıları alt üst eder.",
+   "ar": "التحليل العميق بيقلب الأحكام السطحية",
+   "bytes": 31488
+  },
+  {
+   "line": 27,
+   "file": "day30-line027.mp3",
+   "sentence_id": "tr-c2-day30r-027",
+   "fr": "Objektiflik, kişisel eğilimleri askıya almaktır.",
+   "ar": "الموضوعية إنك تعلق ميولك الشخصية",
+   "bytes": 28032
+  },
+  {
+   "line": 28,
+   "file": "day30-line028.mp3",
+   "sentence_id": "tr-c2-day30r-028",
+   "fr": "Gün 4 : Diplomatik dil.",
+   "ar": "اليوم 4 : اللغة الدبلوماسية",
+   "bytes": 18624
+  },
+  {
+   "line": 29,
+   "file": "day30-line029.mp3",
+   "sentence_id": "tr-c2-day30r-029",
+   "fr": "Konuyu uygun bir dille gündeme getirdi.",
+   "ar": "طرح الموضوع بلغة مناسبة",
+   "bytes": 22848
+  },
+  {
+   "line": 30,
+   "file": "day30-line030.mp3",
+   "sentence_id": "tr-c2-day30r-030",
+   "fr": "Endişelerimizi nazikçe ilettik.",
+   "ar": "وصلنا قلقنا بلباقة",
+   "bytes": 18624
+  },
+  {
+   "line": 31,
+   "file": "day30-line031.mp3",
+   "sentence_id": "tr-c2-day30r-031",
+   "fr": "Bu aşamada yorum yapmak istemiyorum.",
+   "ar": "مش حابب أعلق في المرحلة دي",
+   "bytes": 19584
+  },
+  {
+   "line": 32,
+   "file": "day30-line032.mp3",
+   "sentence_id": "tr-c2-day30r-032",
+   "fr": "Hassas konularda temkinli konuşmayı tercih ederim.",
+   "ar": "بفضل الكلام الحذر في المواضيع الحساسة",
+   "bytes": 22848
+  },
+  {
+   "line": 33,
+   "file": "day30-line033.mp3",
+   "sentence_id": "tr-c2-day30r-033",
+   "fr": "Bu konudaki tutumumuz nettir.",
+   "ar": "موقفنا في الموضوع ده واضح",
+   "bytes": 18048
+  },
+  {
+   "line": 34,
+   "file": "day30-line034.mp3",
+   "sentence_id": "tr-c2-day30r-034",
+   "fr": "Masada her seçenek açık tutulmalıdır.",
+   "ar": "كل الخيارات لازم تفضل مفتوحة على الطاولة",
+   "bytes": 20928
+  },
+  {
+   "line": 35,
+   "file": "day30-line035.mp3",
+   "sentence_id": "tr-c2-day30r-035",
+   "fr": "Bu mesele karşılıklı iyi niyetle aşılabilir.",
+   "ar": "المسألة دي ممكن تتعدى بحسن نية متبادل",
+   "bytes": 24384
+  },
+  {
+   "line": 36,
+   "file": "day30-line036.mp3",
+   "sentence_id": "tr-c2-day30r-036",
+   "fr": "Gün 5 : Mizah ve hiciv.",
+   "ar": "اليوم 5 : الفكاهة والسخرية",
+   "bytes": 20352
+  },
+  {
+   "line": 37,
+   "file": "day30-line037.mp3",
+   "sentence_id": "tr-c2-day30r-037",
+   "fr": "Mizah, acının en zarif maskesidir.",
+   "ar": "الفكاهة أرقى قناع للألم",
+   "bytes": 26112
+  },
+  {
+   "line": 38,
+   "file": "day30-line038.mp3",
+   "sentence_id": "tr-c2-day30r-038",
+   "fr": "İnce bir espri buzları eritir.",
+   "ar": "النكتة الرقيقة بتذوب التوتر",
+   "bytes": 16512
+  },
+  {
+   "line": 39,
+   "file": "day30-line039.mp3",
+   "sentence_id": "tr-c2-day30r-039",
+   "fr": "Gülmek, en zor anda bile insanı insan tutar.",
+   "ar": "الضحك بيخلي الإنسان إنسان حتى في أصعب لحظة",
+   "bytes": 28608
+  },
+  {
+   "line": 40,
+   "file": "day30-line040.mp3",
+   "sentence_id": "tr-c2-day30r-040",
+   "fr": "Kendi kendine gülebilen kimse yalnız kalmaz.",
+   "ar": "اللي بيعرف يضحك على نفسه مش بيحسش بالوحدة",
+   "bytes": 24384
+  },
+  {
+   "line": 41,
+   "file": "day30-line041.mp3",
+   "sentence_id": "tr-c2-day30r-041",
+   "fr": "Zekâ dolu bir espri uzun bir nutuktan etkilidir.",
+   "ar": "النكتة الذكية أقوى من خطبة طويلة",
+   "bytes": 27072
+  },
+  {
+   "line": 42,
+   "file": "day30-line042.mp3",
+   "sentence_id": "tr-c2-day30r-042",
+   "fr": "İronik bir gülümsemeyle karşıladı haberi.",
+   "ar": "استقبل الخبر بابتسامة ساخرة",
+   "bytes": 21504
+  },
+  {
+   "line": 43,
+   "file": "day30-line043.mp3",
+   "sentence_id": "tr-c2-day30r-043",
+   "fr": "Mizah yazıları gazetenin en çok okunan köşesi.",
+   "ar": "مقالات الفكاهة أكتر زاوية مقروءة في الجورنال",
+   "bytes": 26304
+  },
+  {
+   "line": 44,
+   "file": "day30-line044.mp3",
+   "sentence_id": "tr-c2-day30r-044",
+   "fr": "Gün 7 : İleri akademik yazım.",
+   "ar": "اليوم 7 : الكتابة الأكاديمية المتقدمة",
+   "bytes": 23424
+  },
+  {
+   "line": 45,
+   "file": "day30-line045.mp3",
+   "sentence_id": "tr-c2-day30r-045",
+   "fr": "Tez, alandaki boşluğu doldurmayı amaçlıyor.",
+   "ar": "الرسالة بتهدف تملأ فراغ في المجال",
+   "bytes": 26688
+  },
+  {
+   "line": 46,
+   "file": "day30-line046.mp3",
+   "sentence_id": "tr-c2-day30r-046",
+   "fr": "Metodoloji bölümü araştırmanın güvenilirliğini gösterir.",
+   "ar": "قسم المنهجية بيوضح مصداقية البحث",
+   "bytes": 28608
+  },
+  {
+   "line": 47,
+   "file": "day30-line047.mp3",
+   "sentence_id": "tr-c2-day30r-047",
+   "fr": "Araştırma soruları açık ve ölçülebilir olmalıdır.",
+   "ar": "أسئلة البحث لازم تكون واضحة وقابلة للقياس",
+   "bytes": 28608
+  },
+  {
+   "line": 48,
+   "file": "day30-line048.mp3",
+   "sentence_id": "tr-c2-day30r-048",
+   "fr": "Sınırlılıkların belirtilmesi dürüstlüktür.",
+   "ar": "ذكر المحدوديات أمانة علمية",
+   "bytes": 21888
+  },
+  {
+   "line": 49,
+   "file": "day30-line049.mp3",
+   "sentence_id": "tr-c2-day30r-049",
+   "fr": "Alan yazın haritası araştırmacıya yol gösterir.",
+   "ar": "خريطة الأدبيات بترشد الباحث للطريق",
+   "bytes": 26304
+  },
+  {
+   "line": 50,
+   "file": "day30-line050.mp3",
+   "sentence_id": "tr-c2-day30r-050",
+   "fr": "Katkı sunan her yazarın adı belirtilmelidir.",
+   "ar": "لازم يتكتب اسم كل مساهم",
+   "bytes": 23232
+  },
+  {
+   "line": 51,
+   "file": "day30-line051.mp3",
+   "sentence_id": "tr-c2-day30r-051",
+   "fr": "Yayın süreci sabır ve titizlik ister.",
+   "ar": "عملية النشر محتاجة صبر ودقة",
+   "bytes": 22464
+  },
+  {
+   "line": 52,
+   "file": "day30-line052.mp3",
+   "sentence_id": "tr-c2-day30r-052",
+   "fr": "Gün 8 : Atasözleri ve öğütler.",
+   "ar": "اليوم 8 : الأمثال والحكم",
+   "bytes": 26112
+  },
+  {
+   "line": 53,
+   "file": "day30-line053.mp3",
+   "sentence_id": "tr-c2-day30r-053",
+   "fr": "Damlaya damlaya göl olur.",
+   "ar": "قطرة على قطرة بتعمل بحر",
+   "bytes": 16128
+  },
+  {
+   "line": 54,
+   "file": "day30-line054.mp3",
+   "sentence_id": "tr-c2-day30r-054",
+   "fr": "Gülü seven dikenine katlanır.",
+   "ar": "اللي بيحب الورد بيتحمل شوكه",
+   "bytes": 17088
+  },
+  {
+   "line": 55,
+   "file": "day30-line055.mp3",
+   "sentence_id": "tr-c2-day30r-055",
+   "fr": "Dost acı söyler.",
+   "ar": "الصديق الصادق كلامه مؤلم",
+   "bytes": 12288
+  },
+  {
+   "line": 56,
+   "file": "day30-line056.mp3",
+   "sentence_id": "tr-c2-day30r-056",
+   "fr": "Bir elin nesi var, iki elin sesi var.",
+   "ar": "إيد واحدة مش بتصفق",
+   "bytes": 21312
+  },
+  {
+   "line": 57,
+   "file": "day30-line057.mp3",
+   "sentence_id": "tr-c2-day30r-057",
+   "fr": "İşleyen demir ışıldar.",
+   "ar": "الحديد اللي بيشتغل بيلمع",
+   "bytes": 14784
+  },
+  {
+   "line": 58,
+   "file": "day30-line058.mp3",
+   "sentence_id": "tr-c2-day30r-058",
+   "fr": "Tatlı dil yılanı deliğinden çıkarır.",
+   "ar": "الكلام الحلو بيطلع الحية من جحرها",
+   "bytes": 19392
+  },
+  {
+   "line": 59,
+   "file": "day30-line059.mp3",
+   "sentence_id": "tr-c2-day30r-059",
+   "fr": "Sabreden derviş muradına ermiş.",
+   "ar": "اللي صبر وصل لمراده",
+   "bytes": 20352
+  },
+  {
+   "line": 60,
+   "file": "day30-line060.mp3",
+   "sentence_id": "tr-c2-day30r-060",
+   "fr": "Gün 9 : Klasik edebiyat.",
+   "ar": "اليوم 9 : الأدب الكلاسيكي",
+   "bytes": 20352
+  },
+  {
+   "line": 61,
+   "file": "day30-line061.mp3",
+   "sentence_id": "tr-c2-day30r-061",
+   "fr": "Divan şiiri aruz ölçüsüyle yazılır.",
+   "ar": "شعر الديوان بيتكتب بوزن العروض",
+   "bytes": 19584
+  },
+  {
+   "line": 62,
+   "file": "day30-line062.mp3",
+   "sentence_id": "tr-c2-day30r-062",
+   "fr": "Mesnevî türü uzun hikâyeler anlatır.",
+   "ar": "نوع المثنوي بيحكي قصص طويلة",
+   "bytes": 24768
+  },
+  {
+   "line": 63,
+   "file": "day30-line063.mp3",
+   "sentence_id": "tr-c2-day30r-063",
+   "fr": "Yunus Emre'nin dili sadedir ama derindir.",
+   "ar": "لغة يونس إمره بسيطة بس عميقة",
+   "bytes": 27072
+  },
+  {
+   "line": 64,
+   "file": "day30-line064.mp3",
+   "sentence_id": "tr-c2-day30r-064",
+   "fr": "Klasik eserler çağının dünyasını yansıtır.",
+   "ar": "الأعمال الكلاسيكية بتعكس عالم عصرها",
+   "bytes": 24192
+  },
+  {
+   "line": 65,
+   "file": "day30-line065.mp3",
+   "sentence_id": "tr-c2-day30r-065",
+   "fr": "Şairin dili halktan uzaklaştıkça şiir zayıflar.",
+   "ar": "كل ما لغة الشاعر تبعد عن الناس، الشعر بيضعف",
+   "bytes": 30144
+  },
+  {
+   "line": 66,
+   "file": "day30-line066.mp3",
+   "sentence_id": "tr-c2-day30r-066",
+   "fr": "Edebî türler zamanla evrilir.",
+   "ar": "الأنواع الأدبية بتتطور مع الوقت",
+   "bytes": 19392
+  },
+  {
+   "line": 67,
+   "file": "day30-line067.mp3",
+   "sentence_id": "tr-c2-day30r-067",
+   "fr": "Her klasik, okunduğu çağla yeniden doğar.",
+   "ar": "كل عمل كلاسيكي بينولد من جديد مع العصر اللي بيتقرا فيه",
+   "bytes": 27072
+  },
+  {
+   "line": 68,
+   "file": "day30-line068.mp3",
+   "sentence_id": "tr-c2-day30r-068",
+   "fr": "Gün 10 : Küresel ekonomi.",
+   "ar": "اليوم 10 : الاقتصاد العالمي",
+   "bytes": 19584
+  },
+  {
+   "line": 69,
+   "file": "day30-line069.mp3",
+   "sentence_id": "tr-c2-day30r-069",
+   "fr": "Küreselleşme ekonomileri birbirine bağladı.",
+   "ar": "العولمة ربطت الاقتصادات ببعض",
+   "bytes": 25152
+  },
+  {
+   "line": 70,
+   "file": "day30-line070.mp3",
+   "sentence_id": "tr-c2-day30r-070",
+   "fr": "Dünya ticareti korumacı dalgalara sahne oluyor.",
+   "ar": "التجارة العالمية بتشهد موجات حماية",
+   "bytes": 24192
+  },
+  {
+   "line": 71,
+   "file": "day30-line071.mp3",
+   "sentence_id": "tr-c2-day30r-071",
+   "fr": "Enerji fiyatları küresel enflasyonu tetikliyor.",
+   "ar": "أسعار الطاقة بتشعل التضخم العالمي",
+   "bytes": 27072
+  },
+  {
+   "line": 72,
+   "file": "day30-line072.mp3",
+   "sentence_id": "tr-c2-day30r-072",
+   "fr": "Kuzey-Güney uçurumu kapanmıyor.",
+   "ar": "الهوة بين الشمال والجنوب مش بتتقفل",
+   "bytes": 18048
+  },
+  {
+   "line": 73,
+   "file": "day30-line073.mp3",
+   "sentence_id": "tr-c2-day30r-073",
+   "fr": "Yaptırımlar hedef ülkelerden çok halkları vuruyor.",
+   "ar": "العقوبات بتصيب الشعوب أكتر من الحكومات",
+   "bytes": 27264
+  },
+  {
+   "line": 74,
+   "file": "day30-line074.mp3",
+   "sentence_id": "tr-c2-day30r-074",
+   "fr": "Gıda güvenliği stratejik bir konu oldu.",
+   "ar": "الأمن الغذائي بقى موضوع استراتيجي",
+   "bytes": 21312
+  },
+  {
+   "line": 75,
+   "file": "day30-line075.mp3",
+   "sentence_id": "tr-c2-day30r-075",
+   "fr": "Yeşil dönüşüm küresel ekonomiyi yeniden şekillendiriyor.",
+   "ar": "التحول الأخضر بيعيد تشكيل الاقتصاد العالمي",
+   "bytes": 31104
+  },
+  {
+   "line": 76,
+   "file": "day30-line076.mp3",
+   "sentence_id": "tr-c2-day30r-076",
+   "fr": "Gün 11 : Hukuk ve adalet.",
+   "ar": "اليوم 11 : القانون والعدالة",
+   "bytes": 22272
+  },
+  {
+   "line": 77,
+   "file": "day30-line077.mp3",
+   "sentence_id": "tr-c2-day30r-077",
+   "fr": "Adalet mülkün temelidir.",
+   "ar": "العدل أساس الملك",
+   "bytes": 19392
+  },
+  {
+   "line": 78,
+   "file": "day30-line078.mp3",
+   "sentence_id": "tr-c2-day30r-078",
+   "fr": "Bağımsız yargı demokrasinin güvencesidir.",
+   "ar": "القضاء المستقل ضمانة الديمقراطية",
+   "bytes": 26304
+  },
+  {
+   "line": 79,
+   "file": "day30-line079.mp3",
+   "sentence_id": "tr-c2-day30r-079",
+   "fr": "Uluslararası hukuk güçlünün değil hakkın üstünlüğünü savunur.",
+   "ar": "القانون الدولي بيدافع عن سيادة الحق مش القوة",
+   "bytes": 34944
+  },
+  {
+   "line": 80,
+   "file": "day30-line080.mp3",
+   "sentence_id": "tr-c2-day30r-080",
+   "fr": "Cezanın amacı öç değil, ıslahtır.",
+   "ar": "هدف العقوبة مش الانتقام، الإصلاح",
+   "bytes": 21888
+  },
+  {
+   "line": 81,
+   "file": "day30-line081.mp3",
+   "sentence_id": "tr-c2-day30r-081",
+   "fr": "Savunma hakkı kutsaldır.",
+   "ar": "حق الدفاع مقدس",
+   "bytes": 16512
+  },
+  {
+   "line": 82,
+   "file": "day30-line082.mp3",
+   "sentence_id": "tr-c2-day30r-082",
+   "fr": "Anayasa mahkemesi kanunların denetçisidir.",
+   "ar": "المحكمة الدستورية رقيبة القوانين",
+   "bytes": 22848
+  },
+  {
+   "line": 83,
+   "file": "day30-line083.mp3",
+   "sentence_id": "tr-c2-day30r-083",
+   "fr": "Geç gelen adalet, adalet değildir.",
+   "ar": "العدل اللي بييجي متأخر مش عدل",
+   "bytes": 21312
+  },
+  {
+   "line": 84,
+   "file": "day30-line084.mp3",
+   "sentence_id": "tr-c2-day30r-084",
+   "fr": "Gün 13 : Psikoloji ve davranış.",
+   "ar": "اليوم 13 : علم النفس والسلوك",
+   "bytes": 24192
+  },
+  {
+   "line": 85,
+   "file": "day30-line085.mp3",
+   "sentence_id": "tr-c2-day30r-085",
+   "fr": "İnsan davranışları çoğu zaman bilinçdışı süreçlerle şekillenir.",
+   "ar": "سلوك الإنسان كتير بيتشكل بعمليات لاواعية",
+   "bytes": 32064
+  },
+  {
+   "line": 86,
+   "file": "day30-line086.mp3",
+   "sentence_id": "tr-c2-day30r-086",
+   "fr": "Empati, öğrenilebilen bir beceridir.",
+   "ar": "التعاطف مهارة بتتعلم",
+   "bytes": 21312
+  },
+  {
+   "line": 87,
+   "file": "day30-line087.mp3",
+   "sentence_id": "tr-c2-day30r-087",
+   "fr": "Öz farkındalık, kişisel gelişimin ilk basamağıdır.",
+   "ar": "الوعي الذاتي أول درجة في التطور الشخصي",
+   "bytes": 29568
+  },
+  {
+   "line": 88,
+   "file": "day30-line088.mp3",
+   "sentence_id": "tr-c2-day30r-088",
+   "fr": "Duygusal zekâ, analitik zekâ kadar önemlidir.",
+   "ar": "الذكاء العاطفي مهم زي الذكاء التحليلي",
+   "bytes": 26304
+  },
+  {
+   "line": 89,
+   "file": "day30-line089.mp3",
+   "sentence_id": "tr-c2-day30r-089",
+   "fr": "İçsel motivasyon dışsal ödülden kalıcıdır.",
+   "ar": "الحافز الداخلي أدوم من المكافأة الخارجية",
+   "bytes": 27648
+  },
+  {
+   "line": 90,
+   "file": "day30-line090.mp3",
+   "sentence_id": "tr-c2-day30r-090",
+   "fr": "Kendine şefkat göstermek bencillik değildir.",
+   "ar": "إنك ترحم نفسك مش أنانية",
+   "bytes": 22272
+  },
+  {
+   "line": 91,
+   "file": "day30-line091.mp3",
+   "sentence_id": "tr-c2-day30r-091",
+   "fr": "Değişim, konfor alanının dışında başlar.",
+   "ar": "التغيير بيبدأ بره منطقة الراحة",
+   "bytes": 23808
+  },
+  {
+   "line": 92,
+   "file": "day30-line092.mp3",
+   "sentence_id": "tr-c2-day30r-092",
+   "fr": "Gün 14 : Siyaset felsefesi.",
+   "ar": "اليوم 14 : الفكر السياسي",
+   "bytes": 22848
+  },
+  {
+   "line": 93,
+   "file": "day30-line093.mp3",
+   "sentence_id": "tr-c2-day30r-093",
+   "fr": "İktidar kimin elinde olursa olsun denetlenmelidir.",
+   "ar": "السلطة لازم تتراقب مهما كان اللي ماسكها",
+   "bytes": 26112
+  },
+  {
+   "line": 94,
+   "file": "day30-line094.mp3",
+   "sentence_id": "tr-c2-day30r-094",
+   "fr": "Çoğunluğun iradesi azınlığın hakkını ezmemelidir.",
+   "ar": "إرادة الأغلبية ما المفروضش تسحق حق الأقلية",
+   "bytes": 29568
+  },
+  {
+   "line": 95,
+   "file": "day30-line095.mp3",
+   "sentence_id": "tr-c2-day30r-095",
+   "fr": "Katılımcı demokrasi vatandaşı pasif izleyiciden aktör yapar.",
+   "ar": "الديمقراطية التشاركية بتحول المواطن من متفرج لفاعل",
+   "bytes": 35328
+  },
+  {
+   "line": 96,
+   "file": "day30-line096.mp3",
+   "sentence_id": "tr-c2-day30r-096",
+   "fr": "Adaletsiz yasaya itaat tartışması yüzyıllardır sürer.",
+   "ar": "نقاش طاعة القانون الظالم مستمر من قرون",
+   "bytes": 31488
+  },
+  {
+   "line": 97,
+   "file": "day30-line097.mp3",
+   "sentence_id": "tr-c2-day30r-097",
+   "fr": "İdeolojiler gerçekliği basitleştirir.",
+   "ar": "الأيديولوجيات بتبسط الواقع",
+   "bytes": 22464
+  },
+  {
+   "line": 98,
+   "file": "day30-line098.mp3",
+   "sentence_id": "tr-c2-day30r-098",
+   "fr": "Siyaset, uzlaşma sanatıdır.",
+   "ar": "السياسة فن التوافق",
+   "bytes": 19392
+  },
+  {
+   "line": 99,
+   "file": "day30-line099.mp3",
+   "sentence_id": "tr-c2-day30r-099",
+   "fr": "Toplum sözleşmesi karşılıklı taahhüde dayanır.",
+   "ar": "العقد الاجتماعي مبني على التزام متبادل",
+   "bytes": 27264
+  },
+  {
+   "line": 100,
+   "file": "day30-line100.mp3",
+   "sentence_id": "tr-c2-day30r-100",
+   "fr": "Gün 15 : Bilgi teorisi.",
+   "ar": "اليوم 15 : نظرية المعرفة والعلم",
+   "bytes": 20352
+  },
+  {
+   "line": 101,
+   "file": "day30-line101.mp3",
+   "sentence_id": "tr-c2-day30r-101",
+   "fr": "Doğru bilgiye nasıl ulaşırız sorusu felsefenin kalbidir.",
+   "ar": "سؤال إزاي نوصل للمعرفة الصحيحة هو قلب الفلسفة",
+   "bytes": 33408
+  },
+  {
+   "line": 102,
+   "file": "day30-line102.mp3",
+   "sentence_id": "tr-c2-day30r-102",
+   "fr": "Bildiğini sanan, öğrenmeye kapıyı kapar.",
+   "ar": "اللي فاكر إنه عارف بيقفل باب التعلم",
+   "bytes": 22848
+  },
+  {
+   "line": 103,
+   "file": "day30-line103.mp3",
+   "sentence_id": "tr-c2-day30r-103",
+   "fr": "Mutlak doğruya ulaşmak mümkün mü, bilinmez.",
+   "ar": "هل ممكن نوصل للحقيقة المطلقة؟ محدش يعرف",
+   "bytes": 24384
+  },
+  {
+   "line": 104,
+   "file": "day30-line104.mp3",
+   "sentence_id": "tr-c2-day30r-104",
+   "fr": "Şüphe, dogmatizmin panzehiridir.",
+   "ar": "الشك ترياق الدوجماطية",
+   "bytes": 22848
+  },
+  {
+   "line": 105,
+   "file": "day30-line105.mp3",
+   "sentence_id": "tr-c2-day30r-105",
+   "fr": "Aldatıcı duyular, sağlam akılla dengelenir.",
+   "ar": "الحواس المخادعة بتتعادل بالعقل السليم",
+   "bytes": 23808
+  },
+  {
+   "line": 106,
+   "file": "day30-line106.mp3",
+   "sentence_id": "tr-c2-day30r-106",
+   "fr": "Dil, düşüncemizin sınırlarını çizer mi?",
+   "ar": "اللغة بترسم حدود تفكيرنا؟",
+   "bytes": 22464
+  },
+  {
+   "line": 107,
+   "file": "day30-line107.mp3",
+   "sentence_id": "tr-c2-day30r-107",
+   "fr": "Bilim ilerler, sorular kalır.",
+   "ar": "العلم بيتقدم والأسئلة بتفضل",
+   "bytes": 19968
+  },
+  {
+   "line": 108,
+   "file": "day30-line108.mp3",
+   "sentence_id": "tr-c2-day30r-108",
+   "fr": "Gün 16 : Köşe yazısı.",
+   "ar": "اليوم 16 : المقال والرأي الصحفي",
+   "bytes": 19584
+  },
+  {
+   "line": 109,
+   "file": "day30-line109.mp3",
+   "sentence_id": "tr-c2-day30r-109",
+   "fr": "İyi bir köşe yazısı tek fikir etrafında döner.",
+   "ar": "المقال الكويس بيدور حوالين فكرة واحدة",
+   "bytes": 23232
+  },
+  {
+   "line": 110,
+   "file": "day30-line110.mp3",
+   "sentence_id": "tr-c2-day30r-110",
+   "fr": "Köşe yazarı gündemi yakalar ama kalıcı olanı da görür.",
+   "ar": "كاتب العمود بيمسك الحدث بس كمان بيشوف الدائم",
+   "bytes": 30144
+  },
+  {
+   "line": 111,
+   "file": "day30-line111.mp3",
+   "sentence_id": "tr-c2-day30r-111",
+   "fr": "Güçlü bir giriş, okuru yazıya bağlar.",
+   "ar": "المقدمة القوية بتربط القارئ بالمقال",
+   "bytes": 23424
+  },
+  {
+   "line": 112,
+   "file": "day30-line112.mp3",
+   "sentence_id": "tr-c2-day30r-112",
+   "fr": "Köşe yazısında üslup, fikir kadar önemlidir.",
+   "ar": "في المقال، الأسلوب مهم زي الفكرة",
+   "bytes": 24192
+  },
+  {
+   "line": 113,
+   "file": "day30-line113.mp3",
+   "sentence_id": "tr-c2-day30r-113",
+   "fr": "Yazar, okuruna saygı duymalı, onu küçümsememelidir.",
+   "ar": "الكاتب لازم يحترم قارئه، ما يستصغرهوش",
+   "bytes": 28224
+  },
+  {
+   "line": 114,
+   "file": "day30-line114.mp3",
+   "sentence_id": "tr-c2-day30r-114",
+   "fr": "Cesur kalem, bedelini bilerek yazar.",
+   "ar": "القلم الشجاع بيكتب وهو عارف الثمن",
+   "bytes": 21312
+  },
+  {
+   "line": 115,
+   "file": "day30-line115.mp3",
+   "sentence_id": "tr-c2-day30r-115",
+   "fr": "Köşe yazısı, günün nabzını tarihe not düşer.",
+   "ar": "المقال بيسجل نبض اليوم في التاريخ",
+   "bytes": 27648
+  },
+  {
+   "line": 116,
+   "file": "day30-line116.mp3",
+   "sentence_id": "tr-c2-day30r-116",
+   "fr": "Gün 17 : Etik ve sorumluluk.",
+   "ar": "اليوم 17 : الأخلاق والمسؤولية",
+   "bytes": 25344
+  },
+  {
+   "line": 117,
+   "file": "day30-line117.mp3",
+   "sentence_id": "tr-c2-day30r-117",
+   "fr": "Ahlak, kimsenin görmediği yerde doğru olanı yapmaktır.",
+   "ar": "الأخلاق إنك تعمل الصح لما محدش شايفك",
+   "bytes": 32448
+  },
+  {
+   "line": 118,
+   "file": "day30-line118.mp3",
+   "sentence_id": "tr-c2-day30r-118",
+   "fr": "Sonuçlar niyetleri her zaman haklı çıkarmaz.",
+   "ar": "النتايج مش دايماً بتبرر النوايا",
+   "bytes": 22848
+  },
+  {
+   "line": 119,
+   "file": "day30-line119.mp3",
+   "sentence_id": "tr-c2-day30r-119",
+   "fr": "Meslek etiği, diplomanın yanında gelmez; seçimle gelir.",
+   "ar": "أخلاقيات المهنة مش بتيجي مع الشهادة؛ بتيجي بالاختيار",
+   "bytes": 32832
+  },
+  {
+   "line": 120,
+   "file": "day30-line120.mp3",
+   "sentence_id": "tr-c2-day30r-120",
+   "fr": "Vicdan, içimizdeki en eski yargıçtır.",
+   "ar": "الضمير أقدم قاضي جوانا",
+   "bytes": 22464
+  },
+  {
+   "line": 121,
+   "file": "day30-line121.mp3",
+   "sentence_id": "tr-c2-day30r-121",
+   "fr": "Doğruluk pahalıdır ama bedelini ödemeye değer.",
+   "ar": "الصدق غالي بس يستاهل ثمنه",
+   "bytes": 29952
+  },
+  {
+   "line": 122,
+   "file": "day30-line122.mp3",
+   "sentence_id": "tr-c2-day30r-122",
+   "fr": "Gelecek nesillere karşı da sorumluyuz.",
+   "ar": "إحنا مسؤولين قدام الأجيال الجاية كمان",
+   "bytes": 20352
+  },
+  {
+   "line": 123,
+   "file": "day30-line123.mp3",
+   "sentence_id": "tr-c2-day30r-123",
+   "fr": "Hiçbir başarı, lekelenmiş bir vicdana değmez.",
+   "ar": "مفيش نجاح يستاهل ضمير ملطخ",
+   "bytes": 25728
+  },
+  {
+   "line": 124,
+   "file": "day30-line124.mp3",
+   "sentence_id": "tr-c2-day30r-124",
+   "fr": "Gün 19 : Sanat ve eleştiri.",
+   "ar": "اليوم 19 : الفنون والنقد",
+   "bytes": 23424
+  },
+  {
+   "line": 125,
+   "file": "day30-line125.mp3",
+   "sentence_id": "tr-c2-day30r-125",
+   "fr": "Eleştiri sanatı yüceltmek içindir, yermek için değil.",
+   "ar": "النقد علشان يرفع الفن مش علشان يهينه",
+   "bytes": 31488
+  },
+  {
+   "line": 126,
+   "file": "day30-line126.mp3",
+   "sentence_id": "tr-c2-day30r-126",
+   "fr": "Sanat eleştirmeni, izleyiciyle sanatçı arasında tercümandır.",
+   "ar": "الناقد الفني مترجم بين المشاهد والفنان",
+   "bytes": 33984
+  },
+  {
+   "line": 127,
+   "file": "day30-line127.mp3",
+   "sentence_id": "tr-c2-day30r-127",
+   "fr": "Kitsch, duygunun ucuz taklididir.",
+   "ar": "الفن الرديء تقليد رخيص للمشاعر",
+   "bytes": 21888
+  },
+  {
+   "line": 128,
+   "file": "day30-line128.mp3",
+   "sentence_id": "tr-c2-day30r-128",
+   "fr": "Eser mi önemli, sanatçı mı: eski bir tartışma.",
+   "ar": "العمل ولا الفنان الأهم: نقاش قديم",
+   "bytes": 27648
+  },
+  {
+   "line": 129,
+   "file": "day30-line129.mp3",
+   "sentence_id": "tr-c2-day30r-129",
+   "fr": "Sanat tarihi, iktidarların da tarihidir.",
+   "ar": "تاريخ الفن كمان تاريخ السلطات",
+   "bytes": 24192
+  },
+  {
+   "line": 130,
+   "file": "day30-line130.mp3",
+   "sentence_id": "tr-c2-day30r-130",
+   "fr": "Sanatta yenilik, geleneği anlamakla başlar.",
+   "ar": "التجديد في الفن بيبدأ بفهم التراث",
+   "bytes": 26112
+  },
+  {
+   "line": 131,
+   "file": "day30-line131.mp3",
+   "sentence_id": "tr-c2-day30r-131",
+   "fr": "Beğeni kişiseldir ama tartışılabilir.",
+   "ar": "الذوق شخصي بس قابل للنقاش",
+   "bytes": 22464
+  },
+  {
+   "line": 132,
+   "file": "day30-line132.mp3",
+   "sentence_id": "tr-c2-day30r-132",
+   "fr": "Gün 20 : Dil ve kullanım.",
+   "ar": "اليوم 20 : اللغة واستخدامها",
+   "bytes": 19392
+  },
+  {
+   "line": 133,
+   "file": "day30-line133.mp3",
+   "sentence_id": "tr-c2-day30r-133",
+   "fr": "Dil, yaşayan bir organizmadır.",
+   "ar": "اللغة كائن حي",
+   "bytes": 18624
+  },
+  {
+   "line": 134,
+   "file": "day30-line134.mp3",
+   "sentence_id": "tr-c2-day30r-134",
+   "fr": "Gençlerin dili her kuşakta eleştirilir.",
+   "ar": "لغة الشباب بتتنتقد في كل جيل",
+   "bytes": 20544
+  },
+  {
+   "line": 135,
+   "file": "day30-line135.mp3",
+   "sentence_id": "tr-c2-day30r-135",
+   "fr": "Ağızlar dilin renkleridir.",
+   "ar": "اللهجات ألوان اللغة",
+   "bytes": 17664
+  },
+  {
+   "line": 136,
+   "file": "day30-line136.mp3",
+   "sentence_id": "tr-c2-day30r-136",
+   "fr": "Dilini kaybeden, hafızasını kaybeder.",
+   "ar": "اللي بيفقد لغته بيفقد ذاكرته",
+   "bytes": 26112
+  },
+  {
+   "line": 137,
+   "file": "day30-line137.mp3",
+   "sentence_id": "tr-c2-day30r-137",
+   "fr": "Çeviri, imkânsızın sanatıdır.",
+   "ar": "الترجمة فن المستحيل",
+   "bytes": 20928
+  },
+  {
+   "line": 138,
+   "file": "day30-line138.mp3",
+   "sentence_id": "tr-c2-day30r-138",
+   "fr": "Yazı dili ile konuşma dili arasındaki mesafe büyüyor.",
+   "ar": "المسافة بين لغة الكتابة ولغة الكلام بتزيد",
+   "bytes": 27264
+  },
+  {
+   "line": 139,
+   "file": "day30-line139.mp3",
+   "sentence_id": "tr-c2-day30r-139",
+   "fr": "Kelimelerle düşünürüz; kelimelerle sınırlanırız.",
+   "ar": "بنفكر بالكلمات وبنتحدد بيها",
+   "bytes": 27648
+  },
+  {
+   "line": 140,
+   "file": "day30-line140.mp3",
+   "sentence_id": "tr-c2-day30r-140",
+   "fr": "Gün 21 : Derin ilişkiler.",
+   "ar": "اليوم 21 : العلاقات والمشاعر المتقدمة",
+   "bytes": 20544
+  },
+  {
+   "line": 141,
+   "file": "day30-line141.mp3",
+   "sentence_id": "tr-c2-day30r-141",
+   "fr": "Sevgi, özgürlükle beslenir; sahiplenmeyle değil.",
+   "ar": "الحب بيتغذى بالحرية مش بالتملك",
+   "bytes": 26304
+  },
+  {
+   "line": 142,
+   "file": "day30-line142.mp3",
+   "sentence_id": "tr-c2-day30r-142",
+   "fr": "Sınır koymak, sevgisizlik değil saygıdır.",
+   "ar": "وضع الحدود احترام مش قلة حب",
+   "bytes": 25152
+  },
+  {
+   "line": 143,
+   "file": "day30-line143.mp3",
+   "sentence_id": "tr-c2-day30r-143",
+   "fr": "Kırılan güveni onarmak zamana yayılır.",
+   "ar": "إصلاح الثقة المكسورة محتاج وقت",
+   "bytes": 24768
+  },
+  {
+   "line": 144,
+   "file": "day30-line144.mp3",
+   "sentence_id": "tr-c2-day30r-144",
+   "fr": "Her vedâ bir başlangıçtır aslında.",
+   "ar": "كل وداع في الحقيقة بداية",
+   "bytes": 18432
+  },
+  {
+   "line": 145,
+   "file": "day30-line145.mp3",
+   "sentence_id": "tr-c2-day30r-145",
+   "fr": "Aile, kusurumuzla sevildiğimiz tek yerdir.",
+   "ar": "البيت هو المكان الوحيد اللي بنتحب فيه بعيوبنا",
+   "bytes": 27072
+  },
+  {
+   "line": 146,
+   "file": "day30-line146.mp3",
+   "sentence_id": "tr-c2-day30r-146",
+   "fr": "Yalnızlık da bir ihtiyaçtır bazen.",
+   "ar": "الوحدة أحياناً حاجة مطلوبة",
+   "bytes": 19392
+  },
+  {
+   "line": 147,
+   "file": "day30-line147.mp3",
+   "sentence_id": "tr-c2-day30r-147",
+   "fr": "Sevgi eylemle kanıtlanır, sözle değil.",
+   "ar": "الحب بيتثبت بالفعل مش بالكلام",
+   "bytes": 25728
+  },
+  {
+   "line": 148,
+   "file": "day30-line148.mp3",
+   "sentence_id": "tr-c2-day30r-148",
+   "fr": "Gün 22 : Şehir ve mimari.",
+   "ar": "اليوم 22 : المدينة والعمران",
+   "bytes": 24192
+  },
+  {
+   "line": 149,
+   "file": "day30-line149.mp3",
+   "sentence_id": "tr-c2-day30r-149",
+   "fr": "Şehirler, yaşayanların ortak eseridir.",
+   "ar": "المدن عمل مشترك لسكانها",
+   "bytes": 25152
+  },
+  {
+   "line": 150,
+   "file": "day30-line150.mp3",
+   "sentence_id": "tr-c2-day30r-150",
+   "fr": "Yeşil alan, şehrin ciğerleridir.",
+   "ar": "المساحات الخضرا رئة المدينة",
+   "bytes": 22464
+  },
+  {
+   "line": 151,
+   "file": "day30-line151.mp3",
+   "sentence_id": "tr-c2-day30r-151",
+   "fr": "Gökyüzünü göremediğin şehir, ruhunu kaybeder.",
+   "ar": "المدينة اللي مش شايف فيها السما بتفقد روحها",
+   "bytes": 27072
+  },
+  {
+   "line": 152,
+   "file": "day30-line152.mp3",
+   "sentence_id": "tr-c2-day30r-152",
+   "fr": "Mahalle, şehrin en küçük toplumsal birimidir.",
+   "ar": "الحارة أصغر وحدة اجتماعية في المدينة",
+   "bytes": 25344
+  },
+  {
+   "line": 153,
+   "file": "day30-line153.mp3",
+   "sentence_id": "tr-c2-day30r-153",
+   "fr": "Caminin minaresiyle gökdelenin camları aynı silüeti paylaşıyor.",
+   "ar": "مئذنة الجامع وزجاج ناطحة السحاب بيتقاسموا نفس الأفق",
+   "bytes": 36288
+  },
+  {
+   "line": 154,
+   "file": "day30-line154.mp3",
+   "sentence_id": "tr-c2-day30r-154",
+   "fr": "Altyapı görünmez ama her şeyi taşır.",
+   "ar": "البنية التحتية مش باينة بس شايلة كل حاجة",
+   "bytes": 22464
+  },
+  {
+   "line": 155,
+   "file": "day30-line155.mp3",
+   "sentence_id": "tr-c2-day30r-155",
+   "fr": "Sokaklar şehrin damarları, meydanlar kalbidir.",
+   "ar": "الشوارع عروق المدينة والميادين قلبها",
+   "bytes": 33024
+  },
+  {
+   "line": 156,
+   "file": "day30-line156.mp3",
+   "sentence_id": "tr-c2-day30r-156",
+   "fr": "Gün 23 : Para ve yatırım.",
+   "ar": "اليوم 23 : المال ve الاستثمار",
+   "bytes": 21504
+  },
+  {
+   "line": 157,
+   "file": "day30-line157.mp3",
+   "sentence_id": "tr-c2-day30r-157",
+   "fr": "Para iyi bir hizmetkâr, kötü bir efendidir.",
+   "ar": "الفلوس خدام كويس بس سيد وحش",
+   "bytes": 28032
+  },
+  {
+   "line": 158,
+   "file": "day30-line158.mp3",
+   "sentence_id": "tr-c2-day30r-158",
+   "fr": "Riski dağıtmak, temel yatırım ilkesidir.",
+   "ar": "توزيع المخاطر مبدأ استثماري أساسي",
+   "bytes": 23808
+  },
+  {
+   "line": 159,
+   "file": "day30-line159.mp3",
+   "sentence_id": "tr-c2-day30r-159",
+   "fr": "Zenginlik harcadığından değil, biriktirdiğinden gelir.",
+   "ar": "الغنى بييجي من اللي بتدخره مش اللي بتصرفه",
+   "bytes": 30912
+  },
+  {
+   "line": 160,
+   "file": "day30-line160.mp3",
+   "sentence_id": "tr-c2-day30r-160",
+   "fr": "Hızlı zenginlik vaadi, genelde hızlı yoksulluk getirir.",
+   "ar": "وعد الغنى السريع عادة بييجيب فقر سريع",
+   "bytes": 33024
+  },
+  {
+   "line": 161,
+   "file": "day30-line161.mp3",
+   "sentence_id": "tr-c2-day30r-161",
+   "fr": "Gelir çeşitlendirmesi güvenlik sağlar.",
+   "ar": "تنويع مصادر الدخل بيدي أمان",
+   "bytes": 21888
+  },
+  {
+   "line": 162,
+   "file": "day30-line162.mp3",
+   "sentence_id": "tr-c2-day30r-162",
+   "fr": "Cimrilik ile tutumluluk arasındaki çizgi incedir.",
+   "ar": "الخط بين البخل والتوفير رفيع",
+   "bytes": 26112
+  },
+  {
+   "line": 163,
+   "file": "day30-line163.mp3",
+   "sentence_id": "tr-c2-day30r-163",
+   "fr": "Kaybedemeyeceğin parayla asla risk alma.",
+   "ar": "أبداً ما تخاطر بفلوس مش قادر تخسرها",
+   "bytes": 27072
+  },
+  {
+   "line": 164,
+   "file": "day30-line164.mp3",
+   "sentence_id": "tr-c2-day30r-164",
+   "fr": "Gün 25 : Gelenek ve miras.",
+   "ar": "اليوم 25 : التراث والتقاليد",
+   "bytes": 27072
+  },
+  {
+   "line": 165,
+   "file": "day30-line165.mp3",
+   "sentence_id": "tr-c2-day30r-165",
+   "fr": "Gelenekler, nesilleri birbirine bağlayan düğümlerdir.",
+   "ar": "التقاليد عقد بتربط الأجيال ببعض",
+   "bytes": 31104
+  },
+  {
+   "line": 166,
+   "file": "day30-line166.mp3",
+   "sentence_id": "tr-c2-day30r-166",
+   "fr": "Düğün adetleri bölgeden bölgeye değişir.",
+   "ar": "عادات الأفراح بتختلف من منطقة لمنطقة",
+   "bytes": 22848
+  },
+  {
+   "line": 167,
+   "file": "day30-line167.mp3",
+   "sentence_id": "tr-c2-day30r-167",
+   "fr": "Türk kahvesi kırk yıllık hatır taşır.",
+   "ar": "القهوة التركية شايلة أربعين سنة مودة",
+   "bytes": 21888
+  },
+  {
+   "line": 168,
+   "file": "day30-line168.mp3",
+   "sentence_id": "tr-c2-day30r-168",
+   "fr": "Geleneksel müzik, modern yorumlarla yaşıyor.",
+   "ar": "الموسيقى التقليدية عايشة بتوزيعات عصرية",
+   "bytes": 22848
+  },
+  {
+   "line": 169,
+   "file": "day30-line169.mp3",
+   "sentence_id": "tr-c2-day30r-169",
+   "fr": "Nazar boncuğu, binlerce yıllık bir sembol.",
+   "ar": "الخرزة الزرقا رمز من آلاف السنين",
+   "bytes": 24192
+  },
+  {
+   "line": 170,
+   "file": "day30-line170.mp3",
+   "sentence_id": "tr-c2-day30r-170",
+   "fr": "Köy düğünleri kolektif sevincin sahnesidir.",
+   "ar": "أفراح القرى مسرح الفرحة الجماعية",
+   "bytes": 24768
+  },
+  {
+   "line": 171,
+   "file": "day30-line171.mp3",
+   "sentence_id": "tr-c2-day30r-171",
+   "fr": "Her el dokuması halı, bir hikâye anlatır.",
+   "ar": "كل سجادة يدوية بتحكي حكاية",
+   "bytes": 26304
+  },
+  {
+   "line": 172,
+   "file": "day30-line172.mp3",
+   "sentence_id": "tr-c2-day30r-172",
+   "fr": "Gün 26 : Maneviyat ve düşünce.",
+   "ar": "اليوم 26 : الروحانيات والفكر",
+   "bytes": 31872
+  },
+  {
+   "line": 173,
+   "file": "day30-line173.mp3",
+   "sentence_id": "tr-c2-day30r-173",
+   "fr": "Tasavvuf, kalbin eğitimidir.",
+   "ar": "التصوف تربية القلب",
+   "bytes": 17664
+  },
+  {
+   "line": 174,
+   "file": "day30-line174.mp3",
+   "sentence_id": "tr-c2-day30r-174",
+   "fr": "Şükür, elindekini görme sanatıdır.",
+   "ar": "الشكر فن إنك تشوف اللي في إيدك",
+   "bytes": 22272
+  },
+  {
+   "line": 175,
+   "file": "day30-line175.mp3",
+   "sentence_id": "tr-c2-day30r-175",
+   "fr": "Yunus'un diliyle: yaratılanı sev, Yaradan'dan ötürü.",
+   "ar": "بلغة يونس: حب المخلوق علشان خالقه",
+   "bytes": 34368
+  },
+  {
+   "line": 176,
+   "file": "day30-line176.mp3",
+   "sentence_id": "tr-c2-day30r-176",
+   "fr": "İnsanın en zor yolculuğu kendi içine olandır.",
+   "ar": "أصعب رحلة للإنسان هي رحلته لجوا نفسه",
+   "bytes": 27648
+  },
+  {
+   "line": 177,
+   "file": "day30-line177.mp3",
+   "sentence_id": "tr-c2-day30r-177",
+   "fr": "Sabır, beklemek değil; beklerken bozulmamaktır.",
+   "ar": "الصبر مش الاستنى؛ الصبر إنك ما تبوظش وإنت مستني",
+   "bytes": 31104
+  },
+  {
+   "line": 178,
+   "file": "day30-line178.mp3",
+   "sentence_id": "tr-c2-day30r-178",
+   "fr": "Ölümü hatırlamak, hayatı ciddiye almaktır.",
+   "ar": "تذكر الموت معناه إنك تاخد الحياة بجدية",
+   "bytes": 23808
+  },
+  {
+   "line": 179,
+   "file": "day30-line179.mp3",
+   "sentence_id": "tr-c2-day30r-179",
+   "fr": "Hakk'ı arayan, önce kendini aramalıdır.",
+   "ar": "اللي بيدور على الحق لازم يدور على نفسه الأول",
+   "bytes": 23424
+  },
+  {
+   "line": 180,
+   "file": "day30-line180.mp3",
+   "sentence_id": "tr-c2-day30r-180",
+   "fr": "Gün 27 : Hitabet sanatı.",
+   "ar": "اليوم 27 : فن الخطابة",
+   "bytes": 23232
+  },
+  {
+   "line": 181,
+   "file": "day30-line181.mp3",
+   "sentence_id": "tr-c2-day30r-181",
+   "fr": "İyi bir konuşmacı önce dinlemesini bilir.",
+   "ar": "المتحدث الكويس بيعرف يسمع الأول",
+   "bytes": 21312
+  },
+  {
+   "line": 182,
+   "file": "day30-line182.mp3",
+   "sentence_id": "tr-c2-day30r-182",
+   "fr": "Duraklamak, zayıflık değil güç gösterisidir.",
+   "ar": "الوقفة مش ضعف، ده استعراض قوة",
+   "bytes": 24768
+  },
+  {
+   "line": 183,
+   "file": "day30-line183.mp3",
+   "sentence_id": "tr-c2-day30r-183",
+   "fr": "En iyi nutuk, kalpten gelendir.",
+   "ar": "أحسن خطبة هي اللي بتيجي من القلب",
+   "bytes": 19968
+  },
+  {
+   "line": 184,
+   "file": "day30-line184.mp3",
+   "sentence_id": "tr-c2-day30r-184",
+   "fr": "Konuşmanın haritası çıkarılmadan sahneye çıkılmaz.",
+   "ar": "ما يتعملش خطاب من غير خريطة",
+   "bytes": 26688
+  },
+  {
+   "line": 185,
+   "file": "day30-line185.mp3",
+   "sentence_id": "tr-c2-day30r-185",
+   "fr": "Korku, hazırlıkla yatışır.",
+   "ar": "الخوف بيهدى بالتحضير",
+   "bytes": 17088
+  },
+  {
+   "line": 186,
+   "file": "day30-line186.mp3",
+   "sentence_id": "tr-c2-day30r-186",
+   "fr": "Sahne tozu yutan, bir daha bırakamaz.",
+   "ar": "اللي طلع على المسرح مرة مش بيعرف يسيبه",
+   "bytes": 19008
+  },
+  {
+   "line": 187,
+   "file": "day30-line187.mp3",
+   "sentence_id": "tr-c2-day30r-187",
+   "fr": "Sözün gücü, doğru anda susmaktan gelir bazen.",
+   "ar": "قوة الكلام أحياناً بتيجي من السكوت في الوقت الصح",
+   "bytes": 28032
+  },
+  {
+   "line": 188,
+   "file": "day30-line188.mp3",
+   "sentence_id": "tr-c2-day30r-188",
+   "fr": "Gün 28 : Büyük sorular.",
+   "ar": "اليوم 28 : الأسئلة الكبرى",
+   "bytes": 21888
+  },
+  {
+   "line": 189,
+   "file": "day30-line189.mp3",
+   "sentence_id": "tr-c2-day30r-189",
+   "fr": "Evrenin bir başlangıcı varsa sonu da var mıdır?",
+   "ar": "لو للكون بداية، يبقى له نهاية؟",
+   "bytes": 28608
+  },
+  {
+   "line": 190,
+   "file": "day30-line190.mp3",
+   "sentence_id": "tr-c2-day30r-190",
+   "fr": "Zaman gerçekten akar mı, yoksa biz mi akarız?",
+   "ar": "الوقت فعلاً بيمشي ولا إحنا اللي بنمشي؟",
+   "bytes": 30528
+  },
+  {
+   "line": 191,
+   "file": "day30-line191.mp3",
+   "sentence_id": "tr-c2-day30r-191",
+   "fr": "Özgür müyüz, yoksa seçimlerimiz belirlenmiş mi?",
+   "ar": "إحنا أحرار ولا اختياراتنا محددة من قبل؟",
+   "bytes": 29184
+  },
+  {
+   "line": 192,
+   "file": "day30-line192.mp3",
+   "sentence_id": "tr-c2-day30r-192",
+   "fr": "Ölüm bir son mudur, dönüşüm mü?",
+   "ar": "الموت نهاية ولا تحول؟",
+   "bytes": 20544
+  },
+  {
+   "line": 193,
+   "file": "day30-line193.mp3",
+   "sentence_id": "tr-c2-day30r-193",
+   "fr": "Teknoloji bizi özgürleştiriyor mu, köleleştiriyor mu?",
+   "ar": "التكنولوجيا بتحررنا ولا بتستعبدنا؟",
+   "bytes": 28032
+  },
+  {
+   "line": 194,
+   "file": "day30-line194.mp3",
+   "sentence_id": "tr-c2-day30r-194",
+   "fr": "Mutluluk amaç mıdır, yan ürün mü?",
+   "ar": "السعادة هدف ولا نتيجة جانبية؟",
+   "bytes": 20352
+  },
+  {
+   "line": 195,
+   "file": "day30-line195.mp3",
+   "sentence_id": "tr-c2-day30r-195",
+   "fr": "Gerçek nedir, sorusu sorulabildiği sürece insan insandır.",
+   "ar": "طالما سؤال 'إيه هي الحقيقة' بيتسأل، الإنسان يفضل إنسان",
+   "bytes": 35904
+  },
+  {
+   "line": 196,
+   "file": "day30-line196.mp3",
+   "sentence_id": "tr-c2-day30r-196",
+   "fr": "Gün 29 : Üst düzey genel tekrar.",
+   "ar": "اليوم 29 : مراجعة عليا",
+   "bytes": 27072
+  },
+  {
+   "line": 197,
+   "file": "day30-line197.mp3",
+   "sentence_id": "tr-c2-day30r-197",
+   "fr": "Öğrenmek, unutmayı da kapsar.",
+   "ar": "التعلم بيشمل النسيان كمان",
+   "bytes": 19008
+  },
+  {
+   "line": 198,
+   "file": "day30-line198.mp3",
+   "sentence_id": "tr-c2-day30r-198",
+   "fr": "Her seviye bir öncekinin üzerine kurulur.",
+   "ar": "كل مستوى مبني على اللي قبله",
+   "bytes": 21504
+  },
+  {
+   "line": 199,
+   "file": "day30-line199.mp3",
+   "sentence_id": "tr-c2-day30r-199",
+   "fr": "Günde on cümle, yılda bir derya eder.",
+   "ar": "عشر جمل في اليوم تعمل بحر في السنة",
+   "bytes": 26688
+  },
+  {
+   "line": 200,
+   "file": "day30-line200.mp3",
+   "sentence_id": "tr-c2-day30r-200",
+   "fr": "Kelime dağarcığı, düşüncenin tuğlasıdır.",
+   "ar": "المفردات طوب الفكر",
+   "bytes": 20544
+  },
+  {
+   "line": 201,
+   "file": "day30-line201.mp3",
+   "sentence_id": "tr-c2-day30r-201",
+   "fr": "Konuşmadan öğrenilen dil, yüzülmeyen havuz gibidir.",
+   "ar": "اللغة اللي بتتعلم من غير كلام زي حمام سباحة ما تنزلش فيه",
+   "bytes": 28224
+  },
+  {
+   "line": 202,
+   "file": "day30-line202.mp3",
+   "sentence_id": "tr-c2-day30r-202",
+   "fr": "Dil öğrenen, iki dünyada yaşar.",
+   "ar": "اللي بيتعلم لغة بيعيش في عالمين",
+   "bytes": 21312
+  },
+  {
+   "line": 203,
+   "file": "day30-line203.mp3",
+   "sentence_id": "tr-c2-day30r-203",
+   "fr": "Bu yolculuğun sonunda gördüğün manzara, senin eserindir.",
+   "ar": "المنظر اللي هتشوفه في آخر الرحلة دي، شغلك إنت",
+   "bytes": 33792
+  },
+  {
+   "line": 204,
+   "file": "day30-line204.mp3",
+   "sentence_id": "tr-c2-day30r-204",
+   "fr": "Harika iş çıkardın, seviyeyi bitirdin.",
+   "ar": "عملت شغل جامد، خلصت المستوى",
+   "bytes": 25728
+  },
+  {
+   "line": 205,
+   "file": "day30-line205.mp3",
+   "sentence_id": "tr-c2-day30r-205",
+   "fr": "Her cümleyi sesli tekrar et, görüşürüz.",
+   "ar": "كرر كل جملة بصوت عالي، نتقابل قريب",
+   "bytes": 21888
+  },
+  {
+   "line": 206,
+   "file": "day30-line206.mp3",
+   "sentence_id": "tr-c2-day30r-206",
+   "fr": "Bitti.",
+   "ar": "خلصنا",
+   "bytes": 8064
+  }
+ ]
+}

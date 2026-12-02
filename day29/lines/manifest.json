@@ -1,0 +1,128 @@
+{
+ "level": "c2",
+ "day": 29,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day29-line001.mp3",
+   "sentence_id": "tr-c2-day29-s01",
+   "fr": "Öğrenmek, unutmayı da kapsar.",
+   "ar": "التعلم بيشمل النسيان كمان",
+   "bytes": 18048
+  },
+  {
+   "line": 2,
+   "file": "day29-line002.mp3",
+   "sentence_id": "tr-c2-day29-s02",
+   "fr": "Dil öğrenmek, dünyayı yeniden öğrenmektir.",
+   "ar": "تعلم اللغة هو إعادة تعلم الدنيا",
+   "bytes": 24192
+  },
+  {
+   "line": 3,
+   "file": "day29-line003.mp3",
+   "sentence_id": "tr-c2-day29-s03",
+   "fr": "Her seviye bir öncekinin üzerine kurulur.",
+   "ar": "كل مستوى مبني على اللي قبله",
+   "bytes": 21312
+  },
+  {
+   "line": 4,
+   "file": "day29-line004.mp3",
+   "sentence_id": "tr-c2-day29-s04",
+   "fr": "Tekrar, bilginin çimentosudur.",
+   "ar": "المراجعة أسمنت المعرفة",
+   "bytes": 17088
+  },
+  {
+   "line": 5,
+   "file": "day29-line005.mp3",
+   "sentence_id": "tr-c2-day29-s05",
+   "fr": "Hata yapmaktan korkan, konuşamaz.",
+   "ar": "اللي خايف من الغلط مش هيتكلم",
+   "bytes": 20352
+  },
+  {
+   "line": 6,
+   "file": "day29-line006.mp3",
+   "sentence_id": "tr-c2-day29-s06",
+   "fr": "Günde on cümle, yılda bir derya eder.",
+   "ar": "عشر جمل في اليوم تعمل بحر في السنة",
+   "bytes": 25728
+  },
+  {
+   "line": 7,
+   "file": "day29-line007.mp3",
+   "sentence_id": "tr-c2-day29-s07",
+   "fr": "Kulak, dilden önce eğitilmelidir.",
+   "ar": "الودن لازم تتدرب قبل اللسان",
+   "bytes": 20352
+  },
+  {
+   "line": 8,
+   "file": "day29-line008.mp3",
+   "sentence_id": "tr-c2-day29-s08",
+   "fr": "Kelime dağarcığı, düşüncenin tuğlasıdır.",
+   "ar": "المفردات طوب الفكر",
+   "bytes": 24192
+  },
+  {
+   "line": 9,
+   "file": "day29-line009.mp3",
+   "sentence_id": "tr-c2-day29-s09",
+   "fr": "Dil, kapıdır; anahtarı sabırdır.",
+   "ar": "اللغة باب ومفتاحها الصبر",
+   "bytes": 20544
+  },
+  {
+   "line": 10,
+   "file": "day29-line010.mp3",
+   "sentence_id": "tr-c2-day29-s10",
+   "fr": "Konuşmadan öğrenilen dil, yüzülmeyen havuz gibidir.",
+   "ar": "اللغة اللي بتتعلم من غير كلام زي حمام سباحة ما تنزلش فيه",
+   "bytes": 27264
+  },
+  {
+   "line": 11,
+   "file": "day29-line011.mp3",
+   "sentence_id": "tr-c2-day29-s11",
+   "fr": "Başlangıçtaki heyecan, ortadaki disiplinle tamamlanır.",
+   "ar": "حماس البداية بيكتمل بانضباط النص",
+   "bytes": 30528
+  },
+  {
+   "line": 12,
+   "file": "day29-line012.mp3",
+   "sentence_id": "tr-c2-day29-s12",
+   "fr": "Küçük hedefler, büyük yolculukları taşır.",
+   "ar": "الأهداف الصغيرة شايلة الرحلات الكبيرة",
+   "bytes": 23424
+  },
+  {
+   "line": 13,
+   "file": "day29-line013.mp3",
+   "sentence_id": "tr-c2-day29-s13",
+   "fr": "Dil öğrenen, iki dünyada yaşar.",
+   "ar": "اللي بيتعلم لغة بيعيش في عالمين",
+   "bytes": 18432
+  },
+  {
+   "line": 14,
+   "file": "day29-line014.mp3",
+   "sentence_id": "tr-c2-day29-s14",
+   "fr": "Vazgeçen kaybeder, devam eden mutlaka ilerler.",
+   "ar": "اللي بيسيب بيخسر، واللي بيكمل أكيد بيتقدم",
+   "bytes": 30144
+  },
+  {
+   "line": 15,
+   "file": "day29-line015.mp3",
+   "sentence_id": "tr-c2-day29-s15",
+   "fr": "Bu yolculuğun sonunda gördüğün manzara, senin eserindir.",
+   "ar": "المنظر اللي هتشوفه في آخر الرحلة دي، شغلك إنت",
+   "bytes": 32832
+  }
+ ]
+}
