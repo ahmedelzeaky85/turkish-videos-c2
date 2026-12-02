@@ -1,0 +1,128 @@
+{
+ "level": "c2",
+ "day": 17,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day17-line001.mp3",
+   "sentence_id": "tr-c2-day17-s01",
+   "fr": "Ahlak, kimsenin görmediği yerde doğru olanı yapmaktır.",
+   "ar": "الأخلاق إنك تعمل الصح لما محدش شايفك",
+   "bytes": 29568
+  },
+  {
+   "line": 2,
+   "file": "day17-line002.mp3",
+   "sentence_id": "tr-c2-day17-s02",
+   "fr": "Sorumluluk almak olgunlaşmaktır.",
+   "ar": "تحمل المسؤولية نضج",
+   "bytes": 19392
+  },
+  {
+   "line": 3,
+   "file": "day17-line003.mp3",
+   "sentence_id": "tr-c2-day17-s03",
+   "fr": "Sonuçlar niyetleri her zaman haklı çıkarmaz.",
+   "ar": "النتايج مش دايماً بتبرر النوايا",
+   "bytes": 25152
+  },
+  {
+   "line": 4,
+   "file": "day17-line004.mp3",
+   "sentence_id": "tr-c2-day17-s04",
+   "fr": "Etik ikilemlerde kolay cevap yoktur.",
+   "ar": "مفيش إجابة سهلة في المعضلات الأخلاقية",
+   "bytes": 21504
+  },
+  {
+   "line": 5,
+   "file": "day17-line005.mp3",
+   "sentence_id": "tr-c2-day17-s05",
+   "fr": "Küçük tavizler büyük yozlaşmaların kapısıdır.",
+   "ar": "التنازلات الصغيرة باب الانحرافات الكبيرة",
+   "bytes": 27648
+  },
+  {
+   "line": 6,
+   "file": "day17-line006.mp3",
+   "sentence_id": "tr-c2-day17-s06",
+   "fr": "Meslek etiği, diplomanın yanında gelmez; seçimle gelir.",
+   "ar": "أخلاقيات المهنة مش بتيجي مع الشهادة؛ بتيجي بالاختيار",
+   "bytes": 31872
+  },
+  {
+   "line": 7,
+   "file": "day17-line007.mp3",
+   "sentence_id": "tr-c2-day17-s07",
+   "fr": "Hesap verebilirlik gücün denetimidir.",
+   "ar": "المساءلة رقابة على القوة",
+   "bytes": 21312
+  },
+  {
+   "line": 8,
+   "file": "day17-line008.mp3",
+   "sentence_id": "tr-c2-day17-s08",
+   "fr": "Vicdan, içimizdeki en eski yargıçtır.",
+   "ar": "الضمير أقدم قاضي جوانا",
+   "bytes": 23808
+  },
+  {
+   "line": 9,
+   "file": "day17-line009.mp3",
+   "sentence_id": "tr-c2-day17-s09",
+   "fr": "İyi niyet, kötü sonucu affettirmez.",
+   "ar": "النية الحلوة مش بتعفي عن النتيجة الوحشة",
+   "bytes": 19968
+  },
+  {
+   "line": 10,
+   "file": "day17-line010.mp3",
+   "sentence_id": "tr-c2-day17-s10",
+   "fr": "Doğruluk pahalıdır ama bedelini ödemeye değer.",
+   "ar": "الصدق غالي بس يستاهل ثمنه",
+   "bytes": 25728
+  },
+  {
+   "line": 11,
+   "file": "day17-line011.mp3",
+   "sentence_id": "tr-c2-day17-s11",
+   "fr": "Sessiz kalmak da bir tercihtir.",
+   "ar": "السكوت كمان اختيار",
+   "bytes": 17472
+  },
+  {
+   "line": 12,
+   "file": "day17-line012.mp3",
+   "sentence_id": "tr-c2-day17-s12",
+   "fr": "Çıkar çatışması dürüstlüğü sınar.",
+   "ar": "تعارض المصالح بيختبر الأمانة",
+   "bytes": 19584
+  },
+  {
+   "line": 13,
+   "file": "day17-line013.mp3",
+   "sentence_id": "tr-c2-day17-s13",
+   "fr": "Gelecek nesillere karşı da sorumluyuz.",
+   "ar": "إحنا مسؤولين قدام الأجيال الجاية كمان",
+   "bytes": 20928
+  },
+  {
+   "line": 14,
+   "file": "day17-line014.mp3",
+   "sentence_id": "tr-c2-day17-s14",
+   "fr": "Ahlaki cesaret, fiziksel cesaretten nadir bulunur.",
+   "ar": "الشجاعة الأخلاقية أندر من الشجاعة الجسدية",
+   "bytes": 29568
+  },
+  {
+   "line": 15,
+   "file": "day17-line015.mp3",
+   "sentence_id": "tr-c2-day17-s15",
+   "fr": "Hiçbir başarı, lekelenmiş bir vicdana değmez.",
+   "ar": "مفيش نجاح يستاهل ضمير ملطخ",
+   "bytes": 25728
+  }
+ ]
+}

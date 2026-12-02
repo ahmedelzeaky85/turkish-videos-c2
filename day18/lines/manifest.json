@@ -1,0 +1,104 @@
+{
+ "level": "c2",
+ "day": 18,
+ "count": 12,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "tr-c2-day18-s01",
+   "fr": "Karar yorgunluğu diye bir şey duydun mu?",
+   "ar": "سمعت عن حاجة اسمها إرهاق القرارات؟",
+   "bytes": 19968
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "tr-c2-day18-s02",
+   "fr": "Evet, gün sonunda hataları artırıyormuş. Öz farkındalık önemli bu yüzden.",
+   "ar": "أيوه، بيقولوا بيزود الأغلاط آخر اليوم. علشان كده الوعي الذاتي مهم",
+   "bytes": 36288
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "tr-c2-day18-s03",
+   "fr": "İktidar kimin elinde olursa olsun denetlenmeli bence.",
+   "ar": "في رأيي السلطة لازم تتراقب مهما كان اللي ماسكها",
+   "bytes": 31488
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "tr-c2-day18-s04",
+   "fr": "Çoğunluğun iradesi azınlığın hakkını ezmemeli tabii.",
+   "ar": "وطبعاً إرادة الأغلبية ما المفروضش تسحق حق الأقلية",
+   "bytes": 28608
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "tr-c2-day18-s05",
+   "fr": "Bilgi meselesine gelirsek: deneyim mi akıl mı sence?",
+   "ar": "لو جينا لموضوع المعرفة: التجربة ولا العقل في رأيك؟",
+   "bytes": 29952
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "tr-c2-day18-s06",
+   "fr": "İkisi birlikte bence. Aldatıcı duyular sağlam akılla dengelenir.",
+   "ar": "الاتنين مع بعض في رأيي. الحواس المخادعة بتتعادل بالعقل السليم",
+   "bytes": 34944
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "tr-c2-day18-s07",
+   "fr": "Şüphe dogmatizmin panzehiridir, katılıyorum.",
+   "ar": "الشك ترياق الدوجماطية، متفق معاك",
+   "bytes": 27072
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "tr-c2-day18-s08",
+   "fr": "Sanat tartışmasına girmeyelim mi, beğeni kişiseldir.",
+   "ar": "خلينا ما ندخلش في نقاش الفن، الذوق شخصي",
+   "bytes": 29184
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "tr-c2-day18-s09",
+   "fr": "Ama tartışılabilir değil mi?",
+   "ar": "بس قابل للنقاش مش كده؟",
+   "bytes": 14592
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "tr-c2-day18-s10",
+   "fr": "Haklısın. Kitsch duygunun ucuz taklidi bence.",
+   "ar": "معاك حق. الفن الرديء في رأيي تقليد رخيص للمشاعر",
+   "bytes": 27072
+  },
+  {
+   "line": 11,
+   "file": "day18-line011.mp3",
+   "sentence_id": "tr-c2-day18-s11",
+   "fr": "İşte buna katılmıyorum ama saygı duyuyorum.",
+   "ar": "هنا مش متفق معاك بس بحترم رأيك",
+   "bytes": 24192
+  },
+  {
+   "line": 12,
+   "file": "day18-line012.mp3",
+   "sentence_id": "tr-c2-day18-s12",
+   "fr": "İşte olması gereken bu.",
+   "ar": "ده اللي المفروض يكون",
+   "bytes": 16128
+  }
+ ]
+}
