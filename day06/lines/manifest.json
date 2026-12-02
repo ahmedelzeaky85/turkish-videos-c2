@@ -1,0 +1,104 @@
+{
+ "level": "c2",
+ "day": 6,
+ "count": 12,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day06-line001.mp3",
+   "sentence_id": "tr-c2-day06-s01",
+   "fr": "Sözcük seçimi gerçekten bu kadar önemli mi?",
+   "ar": "اختيار الكلمات فعلاً مهم للدرجة دي؟",
+   "bytes": 22464
+  },
+  {
+   "line": 2,
+   "file": "day06-line002.mp3",
+   "sentence_id": "tr-c2-day06-s02",
+   "fr": "Kesinlikle, az söyleyip çok şey anlatmak bir sanattır.",
+   "ar": "أكيد، إنك تقول قليل وتفهم كتير ده فن",
+   "bytes": 31488
+  },
+  {
+   "line": 3,
+   "file": "day06-line003.mp3",
+   "sentence_id": "tr-c2-day06-s03",
+   "fr": "Sen o sunumda lafı dolandırmadan konuştun, hoşuma gitti.",
+   "ar": "إنت في العرض اتكلمت على طول من غير لف، عجبني",
+   "bytes": 30144
+  },
+  {
+   "line": 4,
+   "file": "day06-line004.mp3",
+   "sentence_id": "tr-c2-day06-s04",
+   "fr": "Kinayeli konuşmak yerine açık olmayı tercih ederim.",
+   "ar": "بفضل الكلام الصريح على الكلام الساخر",
+   "bytes": 28032
+  },
+  {
+   "line": 5,
+   "file": "day06-line005.mp3",
+   "sentence_id": "tr-c2-day06-s05",
+   "fr": "Bu arada patron bugün etekleri zil çalıyordu sevinçten.",
+   "ar": "بالمناسبة المدير النهارده كان بيطير من الفرحة",
+   "bytes": 28224
+  },
+  {
+   "line": 6,
+   "file": "day06-line006.mp3",
+   "sentence_id": "tr-c2-day06-s06",
+   "fr": "Haklı, eli açık biri, prim dağıtacağını duydum.",
+   "ar": "صح، إنسان كريم، سمعت إنه هيوزع مكافآت",
+   "bytes": 28608
+  },
+  {
+   "line": 7,
+   "file": "day06-line007.mp3",
+   "sentence_id": "tr-c2-day06-s07",
+   "fr": "Ayağını yorganına göre uzat demişti geçen toplantıda ama.",
+   "ar": "بس هو اللي قال عيش على قد إمكانياتك في الاجتماع اللي فات",
+   "bytes": 28032
+  },
+  {
+   "line": 8,
+   "file": "day06-line008.mp3",
+   "sentence_id": "tr-c2-day06-s08",
+   "fr": "Dost acı söyler, ondan.",
+   "ar": "الصديق الصادق كلامه مؤلم، علشان كده",
+   "bytes": 14784
+  },
+  {
+   "line": 9,
+   "file": "day06-line009.mp3",
+   "sentence_id": "tr-c2-day06-s09",
+   "fr": "Doğru. Bir lisan bir insan demişler, sen şimdi üç insan sayılırsın.",
+   "ar": "صح. قالوا لغة زيادة إنسان زيادة، يبقى إنت تلاتة دلوقتي",
+   "bytes": 39168
+  },
+  {
+   "line": 10,
+   "file": "day06-line010.mp3",
+   "sentence_id": "tr-c2-day06-s10",
+   "fr": "Hâlâ dördüncüyü öğreniyorum, damlaya damlaya göl olur.",
+   "ar": "لسه بتعلم الرابعة، قطرة على قطرة بتعمل بحر",
+   "bytes": 28224
+  },
+  {
+   "line": 11,
+   "file": "day06-line011.mp3",
+   "sentence_id": "tr-c2-day06-s11",
+   "fr": "Sabreden derviş muradına ermiş.",
+   "ar": "اللي صبر وصل لمراده",
+   "bytes": 21504
+  },
+  {
+   "line": 12,
+   "file": "day06-line012.mp3",
+   "sentence_id": "tr-c2-day06-s12",
+   "fr": "Aynen öyle. Haftaya görüşürüz.",
+   "ar": "بالظبط كده. نتقابل الأسبوع الجاي",
+   "bytes": 18048
+  }
+ ]
+}
