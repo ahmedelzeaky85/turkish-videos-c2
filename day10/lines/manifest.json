@@ -1,0 +1,128 @@
+{
+ "level": "c2",
+ "day": 10,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day10-line001.mp3",
+   "sentence_id": "tr-c2-day10-s01",
+   "fr": "Küreselleşme ekonomileri birbirine bağladı.",
+   "ar": "العولمة ربطت الاقتصادات ببعض",
+   "bytes": 23424
+  },
+  {
+   "line": 2,
+   "file": "day10-line002.mp3",
+   "sentence_id": "tr-c2-day10-s02",
+   "fr": "Tedarik zincirleri pandemiyle kırıldı.",
+   "ar": "سلاسل الإمداد اتكسرت مع الوبا",
+   "bytes": 19968
+  },
+  {
+   "line": 3,
+   "file": "day10-line003.mp3",
+   "sentence_id": "tr-c2-day10-s03",
+   "fr": "Dünya ticareti korumacı dalgalara sahne oluyor.",
+   "ar": "التجارة العالمية بتشهد موجات حماية",
+   "bytes": 27072
+  },
+  {
+   "line": 4,
+   "file": "day10-line004.mp3",
+   "sentence_id": "tr-c2-day10-s04",
+   "fr": "Gelişmekte olan ülkeler borç yükü altında.",
+   "ar": "الدول النامية تحت عبء الديون",
+   "bytes": 21312
+  },
+  {
+   "line": 5,
+   "file": "day10-line005.mp3",
+   "sentence_id": "tr-c2-day10-s05",
+   "fr": "Uluslararası kuruluşlar ekonomik istikrar için çalışıyor.",
+   "ar": "المنظمات الدولية شغالة للاستقرار الاقتصادي",
+   "bytes": 28224
+  },
+  {
+   "line": 6,
+   "file": "day10-line006.mp3",
+   "sentence_id": "tr-c2-day10-s06",
+   "fr": "Enerji fiyatları küresel enflasyonu tetikliyor.",
+   "ar": "أسعار الطاقة بتشعل التضخم العالمي",
+   "bytes": 27072
+  },
+  {
+   "line": 7,
+   "file": "day10-line007.mp3",
+   "sentence_id": "tr-c2-day10-s07",
+   "fr": "Dijital ekonomi sınırları ortadan kaldırıyor.",
+   "ar": "الاقتصاد الرقمي بيلغي الحدود",
+   "bytes": 20928
+  },
+  {
+   "line": 8,
+   "file": "day10-line008.mp3",
+   "sentence_id": "tr-c2-day10-s08",
+   "fr": "Kuzey-Güney uçurumu kapanmıyor.",
+   "ar": "الهوة بين الشمال والجنوب مش بتتقفل",
+   "bytes": 18048
+  },
+  {
+   "line": 9,
+   "file": "day10-line009.mp3",
+   "sentence_id": "tr-c2-day10-s09",
+   "fr": "Serbest ticaret anlaşmaları tartışmalıdır.",
+   "ar": "اتفاقيات التجارة الحرة مثيرة للجدل",
+   "bytes": 23424
+  },
+  {
+   "line": 10,
+   "file": "day10-line010.mp3",
+   "sentence_id": "tr-c2-day10-s10",
+   "fr": "Yaptırımlar hedef ülkelerden çok halkları vuruyor.",
+   "ar": "العقوبات بتصيب الشعوب أكتر من الحكومات",
+   "bytes": 27072
+  },
+  {
+   "line": 11,
+   "file": "day10-line011.mp3",
+   "sentence_id": "tr-c2-day10-s11",
+   "fr": "Küresel durgunluk sinyalleri güçleniyor.",
+   "ar": "إشارات الركود العالمي بتتقوى",
+   "bytes": 19968
+  },
+  {
+   "line": 12,
+   "file": "day10-line012.mp3",
+   "sentence_id": "tr-c2-day10-s12",
+   "fr": "Çok kutuplu dünya ekonomide de hissediliyor.",
+   "ar": "العالم متعدد الأقطاب باين في الاقتصاد كمان",
+   "bytes": 21504
+  },
+  {
+   "line": 13,
+   "file": "day10-line013.mp3",
+   "sentence_id": "tr-c2-day10-s13",
+   "fr": "Gıda güvenliği stratejik bir konu oldu.",
+   "ar": "الأمن الغذائي بقى موضوع استراتيجي",
+   "bytes": 20544
+  },
+  {
+   "line": 14,
+   "file": "day10-line014.mp3",
+   "sentence_id": "tr-c2-day10-s14",
+   "fr": "Kripto paralar finansal sistemi zorluyor.",
+   "ar": "العملات الرقمية بتحدي النظام المالي",
+   "bytes": 21504
+  },
+  {
+   "line": 15,
+   "file": "day10-line015.mp3",
+   "sentence_id": "tr-c2-day10-s15",
+   "fr": "Yeşil dönüşüm küresel ekonomiyi yeniden şekillendiriyor.",
+   "ar": "التحول الأخضر بيعيد تشكيل الاقتصاد العالمي",
+   "bytes": 29952
+  }
+ ]
+}
