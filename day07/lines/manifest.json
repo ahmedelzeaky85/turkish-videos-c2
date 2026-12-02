@@ -1,0 +1,128 @@
+{
+ "level": "c2",
+ "day": 7,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day07-line001.mp3",
+   "sentence_id": "tr-c2-day07-s01",
+   "fr": "Tez, alandaki boşluğu doldurmayı amaçlıyor.",
+   "ar": "الرسالة بتهدف تملأ فراغ في المجال",
+   "bytes": 22464
+  },
+  {
+   "line": 2,
+   "file": "day07-line002.mp3",
+   "sentence_id": "tr-c2-day07-s02",
+   "fr": "Literatür taraması çalışmanın iskeletini oluşturur.",
+   "ar": "مراجعة الأدبيات بتعمل هيكل الدراسة",
+   "bytes": 27264
+  },
+  {
+   "line": 3,
+   "file": "day07-line003.mp3",
+   "sentence_id": "tr-c2-day07-s03",
+   "fr": "Metodoloji bölümü araştırmanın güvenilirliğini gösterir.",
+   "ar": "قسم المنهجية بيوضح مصداقية البحث",
+   "bytes": 29568
+  },
+  {
+   "line": 4,
+   "file": "day07-line004.mp3",
+   "sentence_id": "tr-c2-day07-s04",
+   "fr": "Atıf yapmadan alıntılamak intihaldir.",
+   "ar": "الاقتباس من غير إسناد سرقة علمية",
+   "bytes": 21312
+  },
+  {
+   "line": 5,
+   "file": "day07-line005.mp3",
+   "sentence_id": "tr-c2-day07-s05",
+   "fr": "Bulgular tartışma bölümünde literatürle karşılaştırılır.",
+   "ar": "النتايج بتتقارن بالأدبيات في قسم المناقشة",
+   "bytes": 28224
+  },
+  {
+   "line": 6,
+   "file": "day07-line006.mp3",
+   "sentence_id": "tr-c2-day07-s06",
+   "fr": "Araştırma soruları açık ve ölçülebilir olmalıdır.",
+   "ar": "أسئلة البحث لازم تكون واضحة وقابلة للقياس",
+   "bytes": 28992
+  },
+  {
+   "line": 7,
+   "file": "day07-line007.mp3",
+   "sentence_id": "tr-c2-day07-s07",
+   "fr": "Özet, çalışmanın özünü birkaç cümlede verir.",
+   "ar": "الملخص بيقدم جوهر الدراسة في شوية جمل",
+   "bytes": 25344
+  },
+  {
+   "line": 8,
+   "file": "day07-line008.mp3",
+   "sentence_id": "tr-c2-day07-s08",
+   "fr": "Sınırlılıkların belirtilmesi dürüstlüktür.",
+   "ar": "ذكر المحدوديات أمانة علمية",
+   "bytes": 21312
+  },
+  {
+   "line": 9,
+   "file": "day07-line009.mp3",
+   "sentence_id": "tr-c2-day07-s09",
+   "fr": "Nicel ve nitel yöntemler birbirini tamamlar.",
+   "ar": "الأساليب الكمية والكيفية بتكمل بعض",
+   "bytes": 24384
+  },
+  {
+   "line": 10,
+   "file": "day07-line010.mp3",
+   "sentence_id": "tr-c2-day07-s10",
+   "fr": "Alan yazın haritası araştırmacıya yol gösterir.",
+   "ar": "خريطة الأدبيات بترشد الباحث للطريق",
+   "bytes": 26112
+  },
+  {
+   "line": 11,
+   "file": "day07-line011.mp3",
+   "sentence_id": "tr-c2-day07-s11",
+   "fr": "Veri toplama araçları geçerlik ve güvenirlik testinden geçmelidir.",
+   "ar": "أدوات جمع البيانات لازم تعدي اختبارات الصدق والثبات",
+   "bytes": 32832
+  },
+  {
+   "line": 12,
+   "file": "day07-line012.mp3",
+   "sentence_id": "tr-c2-day07-s12",
+   "fr": "Sonuçlar genelleştirilirken ihtiyatlı olunmalıdır.",
+   "ar": "لازم الحذر لما بنعمم النتايج",
+   "bytes": 28992
+  },
+  {
+   "line": 13,
+   "file": "day07-line013.mp3",
+   "sentence_id": "tr-c2-day07-s13",
+   "fr": "Katkı sunan her yazarın adı belirtilmelidir.",
+   "ar": "لازم يتكتب اسم كل مساهم",
+   "bytes": 23424
+  },
+  {
+   "line": 14,
+   "file": "day07-line014.mp3",
+   "sentence_id": "tr-c2-day07-s14",
+   "fr": "Araştırma etiği kurul onayı gerektirir.",
+   "ar": "البحث محتاج موافقة لجنة الأخلاقيات",
+   "bytes": 21888
+  },
+  {
+   "line": 15,
+   "file": "day07-line015.mp3",
+   "sentence_id": "tr-c2-day07-s15",
+   "fr": "Yayın süreci sabır ve titizlik ister.",
+   "ar": "عملية النشر محتاجة صبر ودقة",
+   "bytes": 20544
+  }
+ ]
+}

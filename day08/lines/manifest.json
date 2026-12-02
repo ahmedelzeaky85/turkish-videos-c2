@@ -1,0 +1,128 @@
+{
+ "level": "c2",
+ "day": 8,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "tr-c2-day08-s01",
+   "fr": "Damlaya damlaya göl olur.",
+   "ar": "قطرة على قطرة بتعمل بحر",
+   "bytes": 15552
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "tr-c2-day08-s02",
+   "fr": "Bir lisan, bir insan.",
+   "ar": "لغة زيادة، إنسان زيادة",
+   "bytes": 13824
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "tr-c2-day08-s03",
+   "fr": "Gülü seven dikenine katlanır.",
+   "ar": "اللي بيحب الورد بيتحمل شوكه",
+   "bytes": 17088
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "tr-c2-day08-s04",
+   "fr": "Sakla samanı, gelir zamanı.",
+   "ar": "خبي الحاجة، بييجي وقتها",
+   "bytes": 18048
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "tr-c2-day08-s05",
+   "fr": "Ayağını yorganına göre uzat.",
+   "ar": "مد رجلك على قد لحافك",
+   "bytes": 17088
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "tr-c2-day08-s06",
+   "fr": "Dost acı söyler.",
+   "ar": "الصديق الصادق كلامه مؤلم",
+   "bytes": 12288
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "tr-c2-day08-s07",
+   "fr": "Bugünün işini yarına bırakma.",
+   "ar": "ما تؤجلش شغل النهارده لبكرة",
+   "bytes": 15744
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "tr-c2-day08-s08",
+   "fr": "Bir elin nesi var, iki elin sesi var.",
+   "ar": "إيد واحدة مش بتصفق",
+   "bytes": 21504
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "tr-c2-day08-s09",
+   "fr": "Güneş balçıkla sıvanmaz.",
+   "ar": "الشمس ما تتغطاش بالطين",
+   "bytes": 17088
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "tr-c2-day08-s10",
+   "fr": "İşleyen demir ışıldar.",
+   "ar": "الحديد اللي بيشتغل بيلمع",
+   "bytes": 13248
+  },
+  {
+   "line": 11,
+   "file": "day08-line011.mp3",
+   "sentence_id": "tr-c2-day08-s11",
+   "fr": "Keser döner sap döner, gün gelir hesap döner.",
+   "ar": "الدنيا دوارة والحساب بييجي",
+   "bytes": 27264
+  },
+  {
+   "line": 12,
+   "file": "day08-line012.mp3",
+   "sentence_id": "tr-c2-day08-s12",
+   "fr": "Ak akçe kara gün içindir.",
+   "ar": "الفلوس المدخرة ليوم الشدة",
+   "bytes": 17088
+  },
+  {
+   "line": 13,
+   "file": "day08-line013.mp3",
+   "sentence_id": "tr-c2-day08-s13",
+   "fr": "Tatlı dil yılanı deliğinden çıkarır.",
+   "ar": "الكلام الحلو بيطلع الحية من جحرها",
+   "bytes": 19968
+  },
+  {
+   "line": 14,
+   "file": "day08-line014.mp3",
+   "sentence_id": "tr-c2-day08-s14",
+   "fr": "Kendi düşen ağlamaz.",
+   "ar": "اللي بيوقع بنفسه مابيعيطش",
+   "bytes": 15168
+  },
+  {
+   "line": 15,
+   "file": "day08-line015.mp3",
+   "sentence_id": "tr-c2-day08-s15",
+   "fr": "Sabreden derviş muradına ermiş.",
+   "ar": "اللي صبر وصل لمراده",
+   "bytes": 21312
+  }
+ ]
+}
