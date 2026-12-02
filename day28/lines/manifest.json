@@ -1,0 +1,128 @@
+{
+ "level": "c2",
+ "day": 28,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day28-line001.mp3",
+   "sentence_id": "tr-c2-day28-s01",
+   "fr": "Evrenin bir başlangıcı varsa sonu da var mıdır?",
+   "ar": "لو للكون بداية، يبقى له نهاية؟",
+   "bytes": 29184
+  },
+  {
+   "line": 2,
+   "file": "day28-line002.mp3",
+   "sentence_id": "tr-c2-day28-s02",
+   "fr": "Bilincin kaynağı beyin midir, ötesi midir?",
+   "ar": "مصدر الوعي هو المخ ولا حاجة وراه؟",
+   "bytes": 24192
+  },
+  {
+   "line": 3,
+   "file": "day28-line003.mp3",
+   "sentence_id": "tr-c2-day28-s03",
+   "fr": "Zaman gerçekten akar mı, yoksa biz mi akarız?",
+   "ar": "الوقت فعلاً بيمشي ولا إحنا اللي بنمشي؟",
+   "bytes": 27264
+  },
+  {
+   "line": 4,
+   "file": "day28-line004.mp3",
+   "sentence_id": "tr-c2-day28-s04",
+   "fr": "İyilik evrensel midir, kültürel midir?",
+   "ar": "الخير عالمي ولا ثقافي؟",
+   "bytes": 22464
+  },
+  {
+   "line": 5,
+   "file": "day28-line005.mp3",
+   "sentence_id": "tr-c2-day28-s05",
+   "fr": "Yalnız mıyız evrende?",
+   "ar": "إحنا لوحدنا في الكون؟",
+   "bytes": 13824
+  },
+  {
+   "line": 6,
+   "file": "day28-line006.mp3",
+   "sentence_id": "tr-c2-day28-s06",
+   "fr": "Özgür müyüz, yoksa seçimlerimiz belirlenmiş mi?",
+   "ar": "إحنا أحرار ولا اختياراتنا محددة من قبل؟",
+   "bytes": 28032
+  },
+  {
+   "line": 7,
+   "file": "day28-line007.mp3",
+   "sentence_id": "tr-c2-day28-s07",
+   "fr": "Güzellik nesnel midir, öznel mi?",
+   "ar": "الجمال موضوعي ولا شخصي؟",
+   "bytes": 19584
+  },
+  {
+   "line": 8,
+   "file": "day28-line008.mp3",
+   "sentence_id": "tr-c2-day28-s08",
+   "fr": "Ölüm bir son mudur, dönüşüm mü?",
+   "ar": "الموت نهاية ولا تحول؟",
+   "bytes": 20352
+  },
+  {
+   "line": 9,
+   "file": "day28-line009.mp3",
+   "sentence_id": "tr-c2-day28-s09",
+   "fr": "İnsan doğası gereği iyi midir, kötü mü?",
+   "ar": "الإنسان بطبعه كويس ولا وحش؟",
+   "bytes": 22464
+  },
+  {
+   "line": 10,
+   "file": "day28-line010.mp3",
+   "sentence_id": "tr-c2-day28-s10",
+   "fr": "Teknoloji bizi özgürleştiriyor mu, köleleştiriyor mu?",
+   "ar": "التكنولوجيا بتحررنا ولا بتستعبدنا؟",
+   "bytes": 27072
+  },
+  {
+   "line": 11,
+   "file": "day28-line011.mp3",
+   "sentence_id": "tr-c2-day28-s11",
+   "fr": "Anlam bulunur mu, yoksa kurulur mu?",
+   "ar": "المعنى بيتلاقى ولا بيتبنى؟",
+   "bytes": 22848
+  },
+  {
+   "line": 12,
+   "file": "day28-line012.mp3",
+   "sentence_id": "tr-c2-day28-s12",
+   "fr": "Adalet doğada var mıdır, yoksa insan icadı mı?",
+   "ar": "العدل موجود في الطبيعة ولا اختراع إنساني؟",
+   "bytes": 28608
+  },
+  {
+   "line": 13,
+   "file": "day28-line013.mp3",
+   "sentence_id": "tr-c2-day28-s13",
+   "fr": "Mutluluk amaç mıdır, yan ürün mü?",
+   "ar": "السعادة هدف ولا نتيجة جانبية؟",
+   "bytes": 18624
+  },
+  {
+   "line": 14,
+   "file": "day28-line014.mp3",
+   "sentence_id": "tr-c2-day28-s14",
+   "fr": "Tarih ileriye mi gider, döngüsel midir?",
+   "ar": "التاريخ بيمشي لقدام ولا دائري؟",
+   "bytes": 24768
+  },
+  {
+   "line": 15,
+   "file": "day28-line015.mp3",
+   "sentence_id": "tr-c2-day28-s15",
+   "fr": "Gerçek nedir, sorusu sorulabildiği sürece insan insandır.",
+   "ar": "طالما سؤال 'إيه هي الحقيقة' بيتسأل، الإنسان يفضل إنسان",
+   "bytes": 34752
+  }
+ ]
+}
