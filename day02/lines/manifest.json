@@ -1,0 +1,128 @@
+{
+ "level": "c2",
+ "day": 2,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day02-line001.mp3",
+   "sentence_id": "tr-c2-day02-s01",
+   "fr": "Etekleri zil çalıyordu sevinçten.",
+   "ar": "كان بيطير من الفرحة",
+   "bytes": 18048
+  },
+  {
+   "line": 2,
+   "file": "day02-line002.mp3",
+   "sentence_id": "tr-c2-day02-s02",
+   "fr": "Gözü yükseklerde bir adam.",
+   "ar": "راجل طموحه في السما",
+   "bytes": 16512
+  },
+  {
+   "line": 3,
+   "file": "day02-line003.mp3",
+   "sentence_id": "tr-c2-day02-s03",
+   "fr": "Bu meseleye kılı kırk yarıyor.",
+   "ar": "بيعمل حساب لكل تفصيلة في الموضوع ده",
+   "bytes": 17664
+  },
+  {
+   "line": 4,
+   "file": "day02-line004.mp3",
+   "sentence_id": "tr-c2-day02-s04",
+   "fr": "Eli açık biridir, kimseye hayır demez.",
+   "ar": "إنسان كريم، مش بيعرف يقول لأ لحد",
+   "bytes": 22272
+  },
+  {
+   "line": 5,
+   "file": "day02-line005.mp3",
+   "sentence_id": "tr-c2-day02-s05",
+   "fr": "Ağzından baklayı çıkardı sonunda.",
+   "ar": "أخيراً قال اللي في قلبه",
+   "bytes": 20352
+  },
+  {
+   "line": 6,
+   "file": "day02-line006.mp3",
+   "sentence_id": "tr-c2-day02-s06",
+   "fr": "Kafasına koyduğunu yapar.",
+   "ar": "بيعمل اللي عازم عليه",
+   "bytes": 14784
+  },
+  {
+   "line": 7,
+   "file": "day02-line007.mp3",
+   "sentence_id": "tr-c2-day02-s07",
+   "fr": "Bu işin altından kalkmak kolay değil.",
+   "ar": "إنك تقوم بالمهمة دي مش سهل",
+   "bytes": 19008
+  },
+  {
+   "line": 8,
+   "file": "day02-line008.mp3",
+   "sentence_id": "tr-c2-day02-s08",
+   "fr": "Gönlü geniş bir insan, kimseyi kırmaz.",
+   "ar": "إنسان صدره واسع، مش بيكسر بخاطر حد",
+   "bytes": 21312
+  },
+  {
+   "line": 9,
+   "file": "day02-line009.mp3",
+   "sentence_id": "tr-c2-day02-s09",
+   "fr": "Ayağını yorganına göre uzatmalısın.",
+   "ar": "لازم تعيش على قد إمكانياتك",
+   "bytes": 18624
+  },
+  {
+   "line": 10,
+   "file": "day02-line010.mp3",
+   "sentence_id": "tr-c2-day02-s10",
+   "fr": "Bir eli yağda bir eli balda.",
+   "ar": "عايش في نعيم",
+   "bytes": 17664
+  },
+  {
+   "line": 11,
+   "file": "day02-line011.mp3",
+   "sentence_id": "tr-c2-day02-s11",
+   "fr": "İşi gücü bırakıp boş konuşuyor.",
+   "ar": "ساب شغله وقعد يتكلم في الفاضي",
+   "bytes": 16704
+  },
+  {
+   "line": 12,
+   "file": "day02-line012.mp3",
+   "sentence_id": "tr-c2-day02-s12",
+   "fr": "Yüreği ağzına geldi korkudan.",
+   "ar": "قلبه وصل لحنجرته من الخوف",
+   "bytes": 17664
+  },
+  {
+   "line": 13,
+   "file": "day02-line013.mp3",
+   "sentence_id": "tr-c2-day02-s13",
+   "fr": "Körün istediği bir göz, Allah verdi iki göz.",
+   "ar": "طلب حاجة صغيرة، ربنا اداه أكتر منها",
+   "bytes": 24768
+  },
+  {
+   "line": 14,
+   "file": "day02-line014.mp3",
+   "sentence_id": "tr-c2-day02-s14",
+   "fr": "Komşuda pişer, bize de düşer.",
+   "ar": "اللي بيتعمل عند الجيران بيوصلنا منه",
+   "bytes": 19584
+  },
+  {
+   "line": 15,
+   "file": "day02-line015.mp3",
+   "sentence_id": "tr-c2-day02-s15",
+   "fr": "Suya düşen hayalleri bir kenara bıraktı.",
+   "ar": "شال أحلامه اللي ضاعت على جنب",
+   "bytes": 20352
+  }
+ ]
+}
