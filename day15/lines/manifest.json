@@ -1,0 +1,128 @@
+{
+ "level": "c2",
+ "day": 15,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day15-line001.mp3",
+   "sentence_id": "tr-c2-day15-s01",
+   "fr": "Doğru bilgiye nasıl ulaşırız sorusu felsefenin kalbidir.",
+   "ar": "سؤال إزاي نوصل للمعرفة الصحيحة هو قلب الفلسفة",
+   "bytes": 30144
+  },
+  {
+   "line": 2,
+   "file": "day15-line002.mp3",
+   "sentence_id": "tr-c2-day15-s02",
+   "fr": "Deneyim mi, akıl mı: bilginin kaynağı tartışması sürüyor.",
+   "ar": "التجربة ولا العقل: نقاش مصدر المعرفة مستمر",
+   "bytes": 32448
+  },
+  {
+   "line": 3,
+   "file": "day15-line003.mp3",
+   "sentence_id": "tr-c2-day15-s03",
+   "fr": "Bildiğini sanan, öğrenmeye kapıyı kapar.",
+   "ar": "اللي فاكر إنه عارف بيقفل باب التعلم",
+   "bytes": 22848
+  },
+  {
+   "line": 4,
+   "file": "day15-line004.mp3",
+   "sentence_id": "tr-c2-day15-s04",
+   "fr": "Bilimsel teori, yanlışlanabilir olmalıdır.",
+   "ar": "النظرية العلمية لازم تكون قابلة للدحض",
+   "bytes": 24192
+  },
+  {
+   "line": 5,
+   "file": "day15-line005.mp3",
+   "sentence_id": "tr-c2-day15-s05",
+   "fr": "Paradigmalar bilimin yönünü belirler.",
+   "ar": "البارادايمات بتحدد اتجاه العلم",
+   "bytes": 19584
+  },
+  {
+   "line": 6,
+   "file": "day15-line006.mp3",
+   "sentence_id": "tr-c2-day15-s06",
+   "fr": "Mutlak doğruya ulaşmak mümkün mü, bilinmez.",
+   "ar": "هل ممكن نوصل للحقيقة المطلقة؟ محدش يعرف",
+   "bytes": 24768
+  },
+  {
+   "line": 7,
+   "file": "day15-line007.mp3",
+   "sentence_id": "tr-c2-day15-s07",
+   "fr": "Sezgi, deneyimin sessiz bilgisidir.",
+   "ar": "الحدس معرفة التجربة الصامتة",
+   "bytes": 23808
+  },
+  {
+   "line": 8,
+   "file": "day15-line008.mp3",
+   "sentence_id": "tr-c2-day15-s08",
+   "fr": "Şüphe, dogmatizmin panzehiridir.",
+   "ar": "الشك ترياق الدوجماطية",
+   "bytes": 21504
+  },
+  {
+   "line": 9,
+   "file": "day15-line009.mp3",
+   "sentence_id": "tr-c2-day15-s09",
+   "fr": "Her bilgi bir bakış açısı taşır.",
+   "ar": "كل معرفة بتحمل وجهة نظر",
+   "bytes": 17088
+  },
+  {
+   "line": 10,
+   "file": "day15-line010.mp3",
+   "sentence_id": "tr-c2-day15-s10",
+   "fr": "Aldatıcı duyular, sağlam akılla dengelenir.",
+   "ar": "الحواس المخادعة بتتعادل بالعقل السليم",
+   "bytes": 24768
+  },
+  {
+   "line": 11,
+   "file": "day15-line011.mp3",
+   "sentence_id": "tr-c2-day15-s11",
+   "fr": "Bilginin sınırları, cehaletin haritasını çizer.",
+   "ar": "حدود المعرفة بترسم خريطة الجهل",
+   "bytes": 26112
+  },
+  {
+   "line": 12,
+   "file": "day15-line012.mp3",
+   "sentence_id": "tr-c2-day15-s12",
+   "fr": "Kanıt olmadan inanç, temelsiz binadır.",
+   "ar": "الإيمان من غير دليل زي مبنى من غير أساس",
+   "bytes": 24384
+  },
+  {
+   "line": 13,
+   "file": "day15-line013.mp3",
+   "sentence_id": "tr-c2-day15-s13",
+   "fr": "Dil, düşüncemizin sınırlarını çizer mi?",
+   "ar": "اللغة بترسم حدود تفكيرنا؟",
+   "bytes": 21888
+  },
+  {
+   "line": 14,
+   "file": "day15-line014.mp3",
+   "sentence_id": "tr-c2-day15-s14",
+   "fr": "Gerçeklik, algılarımızın ötesinde midir?",
+   "ar": "الحقيقة ورا إدراكنا؟",
+   "bytes": 24384
+  },
+  {
+   "line": 15,
+   "file": "day15-line015.mp3",
+   "sentence_id": "tr-c2-day15-s15",
+   "fr": "Bilim ilerler, sorular kalır.",
+   "ar": "العلم بيتقدم والأسئلة بتفضل",
+   "bytes": 20544
+  }
+ ]
+}
