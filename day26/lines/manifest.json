@@ -1,0 +1,128 @@
+{
+ "level": "c2",
+ "day": 26,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day26-line001.mp3",
+   "sentence_id": "tr-c2-day26-s01",
+   "fr": "Tasavvuf, kalbin eğitimidir.",
+   "ar": "التصوف تربية القلب",
+   "bytes": 18432
+  },
+  {
+   "line": 2,
+   "file": "day26-line002.mp3",
+   "sentence_id": "tr-c2-day26-s02",
+   "fr": "Mevlânâ'nın mesajı yüzyılları aşıyor.",
+   "ar": "رسالة مولانا بتعدي القرون",
+   "bytes": 22848
+  },
+  {
+   "line": 3,
+   "file": "day26-line003.mp3",
+   "sentence_id": "tr-c2-day26-s03",
+   "fr": "Şükür, elindekini görme sanatıdır.",
+   "ar": "الشكر فن إنك تشوف اللي في إيدك",
+   "bytes": 21312
+  },
+  {
+   "line": 4,
+   "file": "day26-line004.mp3",
+   "sentence_id": "tr-c2-day26-s04",
+   "fr": "İç huzur, dış başarıdan önce gelir.",
+   "ar": "السلام الداخلي بييجي قبل النجاح الخارجي",
+   "bytes": 20352
+  },
+  {
+   "line": 5,
+   "file": "day26-line005.mp3",
+   "sentence_id": "tr-c2-day26-s05",
+   "fr": "Dua ile meditasyon arasında ortak bir sükûnet vardır.",
+   "ar": "في سكون مشترك بين الدعا والتأمل",
+   "bytes": 31488
+  },
+  {
+   "line": 6,
+   "file": "day26-line006.mp3",
+   "sentence_id": "tr-c2-day26-s06",
+   "fr": "Yunus'un diliyle: yaratılanı sev, Yaradan'dan ötürü.",
+   "ar": "بلغة يونس: حب المخلوق علشان خالقه",
+   "bytes": 32832
+  },
+  {
+   "line": 7,
+   "file": "day26-line007.mp3",
+   "sentence_id": "tr-c2-day26-s07",
+   "fr": "Kibir, manevi yolculuğun en büyük engelidir.",
+   "ar": "الكبر أكبر عقبة في الرحلة الروحية",
+   "bytes": 30912
+  },
+  {
+   "line": 8,
+   "file": "day26-line008.mp3",
+   "sentence_id": "tr-c2-day26-s08",
+   "fr": "İnsanın en zor yolculuğu kendi içine olandır.",
+   "ar": "أصعب رحلة للإنسان هي رحلته لجوا نفسه",
+   "bytes": 27072
+  },
+  {
+   "line": 9,
+   "file": "day26-line009.mp3",
+   "sentence_id": "tr-c2-day26-s09",
+   "fr": "Sükûnet, gürültülü çağın lüksüdür.",
+   "ar": "السكون رفاهية العصر الصاخب",
+   "bytes": 21888
+  },
+  {
+   "line": 10,
+   "file": "day26-line010.mp3",
+   "sentence_id": "tr-c2-day26-s10",
+   "fr": "Sabır, beklemek değil; beklerken bozulmamaktır.",
+   "ar": "الصبر مش الاستنى؛ الصبر إنك ما تبوظش وإنت مستني",
+   "bytes": 28224
+  },
+  {
+   "line": 11,
+   "file": "day26-line011.mp3",
+   "sentence_id": "tr-c2-day26-s11",
+   "fr": "İyilik, karşılık beklenmedikçe gerçektir.",
+   "ar": "الخير بيكون حقيقي لما يكون من غير انتظار مقابل",
+   "bytes": 23424
+  },
+  {
+   "line": 12,
+   "file": "day26-line012.mp3",
+   "sentence_id": "tr-c2-day26-s12",
+   "fr": "Kalp temizliği, ibadetin özüdür.",
+   "ar": "طهارة القلب جوهر العبادة",
+   "bytes": 23232
+  },
+  {
+   "line": 13,
+   "file": "day26-line013.mp3",
+   "sentence_id": "tr-c2-day26-s13",
+   "fr": "Ölümü hatırlamak, hayatı ciddiye almaktır.",
+   "ar": "تذكر الموت معناه إنك تاخد الحياة بجدية",
+   "bytes": 24384
+  },
+  {
+   "line": 14,
+   "file": "day26-line014.mp3",
+   "sentence_id": "tr-c2-day26-s14",
+   "fr": "Her insanın içinde aydınlatılmayı bekleyen bir köşe vardır.",
+   "ar": "جوا كل إنسان زاوية مستنياه النور",
+   "bytes": 30144
+  },
+  {
+   "line": 15,
+   "file": "day26-line015.mp3",
+   "sentence_id": "tr-c2-day26-s15",
+   "fr": "Hakk'ı arayan, önce kendini aramalıdır.",
+   "ar": "اللي بيدور على الحق لازم يدور على نفسه الأول",
+   "bytes": 22848
+  }
+ ]
+}
