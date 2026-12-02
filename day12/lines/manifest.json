@@ -1,0 +1,104 @@
+{
+ "level": "c2",
+ "day": 12,
+ "count": 12,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day12-line001.mp3",
+   "sentence_id": "tr-c2-day12-s01",
+   "fr": "Tez nasıl gidiyor?",
+   "ar": "الرسالة ماشية إزاي؟",
+   "bytes": 12288
+  },
+  {
+   "line": 2,
+   "file": "day12-line002.mp3",
+   "sentence_id": "tr-c2-day12-s02",
+   "fr": "Literatür taraması bitti, şimdi metodoloji yazıyorum.",
+   "ar": "خلصت مراجعة الأدبيات، دلوقتي بكتب المنهجية",
+   "bytes": 28224
+  },
+  {
+   "line": 3,
+   "file": "day12-line003.mp3",
+   "sentence_id": "tr-c2-day12-s03",
+   "fr": "Atıf konusuna dikkat et, intihal affedilmez.",
+   "ar": "خد بالك من الإسناد، السرقة العلمية مفيهاش عذر",
+   "bytes": 26304
+  },
+  {
+   "line": 4,
+   "file": "day12-line004.mp3",
+   "sentence_id": "tr-c2-day12-s04",
+   "fr": "Tabii ki. Senin köşe yazını okudum bu arada, tek fikir etrafında güzel dönmüş.",
+   "ar": "طبعاً. بالمناسبة قريت مقالك، حلو إنه دار حوالين فكرة واحدة",
+   "bytes": 40128
+  },
+  {
+   "line": 5,
+   "file": "day12-line005.mp3",
+   "sentence_id": "tr-c2-day12-s05",
+   "fr": "Teşekkürler. Kanıtsız hüküm vermemeye çalışıyorum.",
+   "ar": "شكراً. بحاول ما أحكمش من غير دليل",
+   "bytes": 27264
+  },
+  {
+   "line": 6,
+   "file": "day12-line006.mp3",
+   "sentence_id": "tr-c2-day12-s06",
+   "fr": "Küresel ekonomi yazısı da yazmalısın, tedarik zincirleri hâlâ kırık.",
+   "ar": "لازم تكتب مقال عن الاقتصاد العالمي كمان، سلاسل الإمداد لسه مكسورة",
+   "bytes": 35712
+  },
+  {
+   "line": 7,
+   "file": "day12-line007.mp3",
+   "sentence_id": "tr-c2-day12-s07",
+   "fr": "Haklısın, enerji fiyatları da küresel enflasyonu tetikliyor.",
+   "ar": "معاك حق، أسعار الطاقة كمان بتشعل التضخم العالمي",
+   "bytes": 34368
+  },
+  {
+   "line": 8,
+   "file": "day12-line008.mp3",
+   "sentence_id": "tr-c2-day12-s08",
+   "fr": "Adalet yazısı da bekleniyor senden. Geç gelen adalet adalet değildir derler.",
+   "ar": "كمان مستنيين منك مقال عن العدل. بيقولوا العدل المتأخر مش عدل",
+   "bytes": 40512
+  },
+  {
+   "line": 9,
+   "file": "day12-line009.mp3",
+   "sentence_id": "tr-c2-day12-s09",
+   "fr": "Masumiyet karinesi hukuk devletinin şartıdır, ondan başlarım.",
+   "ar": "قرينة البراءة شرط دولة القانون، هبدأ منها",
+   "bytes": 31488
+  },
+  {
+   "line": 10,
+   "file": "day12-line010.mp3",
+   "sentence_id": "tr-c2-day12-s10",
+   "fr": "Güzel. Vicdan en eski yargıçtır sonuçta.",
+   "ar": "جميل. الضمير في الآخر أقدم قاضي",
+   "bytes": 26304
+  },
+  {
+   "line": 11,
+   "file": "day12-line011.mp3",
+   "sentence_id": "tr-c2-day12-s11",
+   "fr": "Aynen. Yarın kütüphanede misin?",
+   "ar": "بالظبط. إنت في المكتبة بكرة؟",
+   "bytes": 19968
+  },
+  {
+   "line": 12,
+   "file": "day12-line012.mp3",
+   "sentence_id": "tr-c2-day12-s12",
+   "fr": "Evet, sabah oradayım.",
+   "ar": "أيوه، هكون هناك الصبح",
+   "bytes": 15552
+  }
+ ]
+}
